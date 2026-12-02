@@ -1,7 +1,7 @@
 schema_version: "1.2"
 record_type: "public_developer_profile"
 document_role: "canonical_machine_readable_profile"
-last_updated: "2026-11-22"
+last_updated: "2026-12-02"
 preferred_languages: ["zh-CN", "en"]
 
 canonical_source:
@@ -68,15 +68,23 @@ projects:
     demo_status: "current_interactive_build"
     demo_mirror_cn: "https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ"
     source_visibility: "public"
-  - id: "deep_sea_garden"
-    name: "深海花园 · Deep Sea Garden"
+  - id: "red_apex"
+    name: "极速之巅 · APEX VELOCITY"
     category: "interactive_games"
-    summary: "WebGPU 实时程序化生成的海底世界；GPU 计算着色器雕刻海床并生成海藻、鱼群与音景，含外海测绘任务与海底日志"
-    stack: ["WebGPU", "WGSL", "JavaScript", "WebAudio"]
-    repository: "https://github.com/STDwang/Deep_Sea_Garden"
-    demo: "https://stdwang.github.io/deep-sea-garden/"
-    demo_status: "current_webgpu_build"
-    demo_mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/deep-sea-garden/?sharecode=QLTHCY272K"
+    summary: "浏览器 3D 赛车：自研车辆动力学与 AI 对手，漂移集气、双喷与氮气冲线"
+    stack: ["Three.js", "WebGL2", "TypeScript"]
+    repository: "https://github.com/STDwang/red_Apex"
+    demo: "https://stdwang.github.io/red_Apex/"
+    demo_status: "current_interactive_build"
+    source_visibility: "public"
+  - id: "darkwood_ember"
+    name: "幽林余烬 · BLACKWOOD EMBER"
+    category: "interactive_games"
+    summary: "369 KB 纯浏览器 WebGL2 俯视角生存恐怖引擎，视野锥射线阴影与程序化音频"
+    stack: ["TypeScript", "WebGL2", "React"]
+    repository: "https://github.com/STDwang/Darkwood_Web"
+    demo: "https://stdwang.github.io/Darkwood_Web/"
+    demo_status: "current_interactive_build"
     source_visibility: "public"
   - id: "penpenweb"
     name: "penpenWeb"
@@ -110,14 +118,15 @@ projects:
 
 game_portal:
   name: "游戏橱窗"
-  summary: "四款游戏的浏览器试玩入口：三款站内构建与独立部署的 APEX；其中两款游戏仅发布构建产物，源码私有"
+  summary: "六款游戏的浏览器试玩入口：三款站内构建与三款独立部署；其中两款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
   url: "https://stdwang.github.io/"
   mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K"
   game_archive: "https://stdwang.github.io/penpenWeb/games/"
   build_repository: "https://github.com/STDwang/STDwang.github.io"
   in_portal_builds: ["darkfairytale", "deep-sea-garden", "meowmatch"]
-  independently_deployed_games: ["APEX · MotorcycleHMI"]
+  independently_deployed_games: ["APEX · MotorcycleHMI", "极速之巅 · APEX VELOCITY", "幽林余烬 · BLACKWOOD EMBER"]
   games_with_private_source: ["黑暗童话", "喵饭家族争夺战"]
+  portal_only_games: ["深海花园 · Deep Sea Garden"]
 
 language_switch:
   default_language: "zh-CN"

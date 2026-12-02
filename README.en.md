@@ -30,18 +30,25 @@ Browser-based 3D motorcycle riding and instrument laboratory, including racing, 
 **[Play online](https://stdwang.github.io/MotorcycleHMI/) · [Source code](https://github.com/STDwang/MotorcycleHMI)**<br>
 [China mirror](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ)
 
-### Deep Sea Garden
+### APEX VELOCITY
 
-`WebGPU` · `WGSL` · `WebAudio`
+`Three.js` · `WebGL2` · `TypeScript`
 
-An underwater world generated entirely in code: seafloor canyons, kelp forests, shipwrecks and fish schools all run in GPU compute shaders, with no textures or model files. Includes an outer-sea survey task and dive journal; desktop Chrome / Edge required.
+A browser 3D racer with custom vehicle dynamics and AI opponents: drift to charge nitro, chain boost jumps, switch between four cameras and weather modes, with on-screen controls on touch devices.
 
-**[Play online](https://stdwang.github.io/deep-sea-garden/) · [Source code](https://github.com/STDwang/Deep_Sea_Garden)**<br>
-[China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/deep-sea-garden/?sharecode=QLTHCY272K)
+**[Play online](https://stdwang.github.io/red_Apex/) · [Source code](https://github.com/STDwang/red_Apex)**
+
+### BLACKWOOD EMBER
+
+`TypeScript` · `WebGL2` · `React`
+
+A 369 KB browser top-down survival horror: scavenge by day, hold the hideout under a flashlight cone at night. Enemies stay hidden in the dark and reveal themselves only through light or sound.
+
+**[Play online](https://stdwang.github.io/Darkwood_Web/) · [Source code](https://github.com/STDwang/Darkwood_Web)**
 
 ### Game portal
 
-Four games: three in-portal builds plus the independently deployed APEX. **Dark Fairy Tale** and **Meow Rice Family Feud** publish playable builds only; their source is private.
+Six games: three in-portal builds plus three independently deployed titles (APEX Motorcycle HMI, APEX VELOCITY and BLACKWOOD EMBER). **Dark Fairy Tale** and **Meow Rice Family Feud** publish playable builds only; their source is private. **Deep Sea Garden** is showcased in the portal only and is not listed as a standalone project.
 
 **[Open game portal](https://stdwang.github.io/) · [View game archive](https://stdwang.github.io/penpenWeb/games/)**<br>
 [China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)

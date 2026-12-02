@@ -30,18 +30,25 @@
 **[在线试玩](https://stdwang.github.io/MotorcycleHMI/) · [项目源码](https://github.com/STDwang/MotorcycleHMI)**<br>
 [国内备用入口](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ)
 
-### 深海花园 · Deep Sea Garden
+### 极速之巅 · APEX VELOCITY
 
-`WebGPU` · `WGSL` · `WebAudio`
+`Three.js` · `WebGL2` · `TypeScript`
 
-一片完全由代码实时生成的海底世界：海床峡谷、海藻森林、沉船与鱼群都跑在 GPU 计算着色器里，没有一张贴图和一个模型文件。含外海测绘任务与海底日志，需桌面版 Chrome / Edge。
+浏览器 3D 赛车：自研车辆动力学与 AI 对手，漂移集气、双喷与氮气冲线；四机位、四天气，触屏设备自动适配虚拟按键。
 
-**[在线试玩](https://stdwang.github.io/deep-sea-garden/) · [项目源码](https://github.com/STDwang/Deep_Sea_Garden)**<br>
-[国内备用入口](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/deep-sea-garden/?sharecode=QLTHCY272K)
+**[在线试玩](https://stdwang.github.io/red_Apex/) · [项目源码](https://github.com/STDwang/red_Apex)**
+
+### 幽林余烬 · BLACKWOOD EMBER
+
+`TypeScript` · `WebGL2` · `React`
+
+369 KB 纯浏览器俯视角生存恐怖：白昼搜刮，黑夜在手电锥光与实时阴影中坚守庇护所；视野锥内外的双重法则让敌人藏于黑暗。
+
+**[在线试玩](https://stdwang.github.io/Darkwood_Web/) · [项目源码](https://github.com/STDwang/Darkwood_Web)**
 
 ### 游戏橱窗
 
-收录 4 款游戏：3 款站内构建，以及独立部署的 APEX。其中「黑暗童话」「喵饭家族争夺战」仅公开可玩构建，源码不公开。
+收录 6 款游戏：3 款站内构建，以及独立部署的 APEX 摩托 HMI、极速之巅与幽林余烬。其中「黑暗童话」「喵饭家族争夺战」仅公开可玩构建，源码不公开；「深海花园」只在游戏橱窗展示，不列为独立项目。
 
 **[打开游戏橱窗](https://stdwang.github.io/) · [查看游戏档案](https://stdwang.github.io/penpenWeb/games/)**<br>
 [国内备用入口](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)
