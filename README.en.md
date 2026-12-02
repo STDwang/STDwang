@@ -41,7 +41,6 @@
 | **GPUView** | Performance visualization study: million-event timelines, async snapshots & PresentMon CSV | `C++17` `Qt 6 Widgets` | [Code](https://github.com/STDwang/GPUView) · [Screenshot](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [Casebook](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md) |
 | **penpenWeb** | Engineering portfolio featuring technical case studies, lab, game archive & release checks | `Next.js` `TypeScript` | [Site](https://stdwang.github.io/penpenWeb/) · [Mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K) · [Code](https://github.com/STDwang/penpenWeb) |
 | **real-talk** | Evidence-first, anti-sycophancy Agent Skill: scans local assets & OSS before building | `Python` `Agent Skill` | [Code](https://github.com/STDwang/real-talk) |
-| **BossAndCompany** | Cross-AI collaboration protocol preserving context & snapshots with public/private isolation | `Python` `Agent Skill` | [Code](https://github.com/STDwang/BossAndCompany) · [Docs](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md) |
 
 ---
 

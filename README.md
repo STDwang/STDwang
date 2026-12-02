@@ -41,7 +41,6 @@
 | **GPUView** | 性能可视化学习项目：百万级事件时间线、异步快照、PresentMon CSV 分析 | `C++17` `Qt 6 Widgets` | [源码](https://github.com/STDwang/GPUView) · [截图](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [案例](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md) |
 | **penpenWeb** | 个人工程作品集主站，含案例研究、个人实验室、游戏档案与发布验证记录 | `Next.js` `TypeScript` | [访问](https://stdwang.github.io/penpenWeb/) · [国内](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K) · [源码](https://github.com/STDwang/penpenWeb) |
 | **real-talk** | 证据优先、反迎合的 Agent Skill：立项前自动盘点本地资产、查重开源与市场数据 | `Python` `Agent Skill` | [源码](https://github.com/STDwang/real-talk) |
-| **BossAndCompany** | 跨 AI 平台的项目协作协议：维护任务快照与交接记录，严格隔离公私档案 | `Python` `Agent Skill` | [源码](https://github.com/STDwang/BossAndCompany) · [文档](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md) |
 
 ---
 
