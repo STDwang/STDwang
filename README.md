@@ -2,129 +2,130 @@
 <!-- HUMAN-READABLE-PROFILE:START -->
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@d49c7ff4dc0544b5a0e95e2e0b36a8afe6d2a75b/assets/hero-mobile-dark.svg?v=20261116-2">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@d49c7ff4dc0544b5a0e95e2e0b36a8afe6d2a75b/assets/hero-mobile-light.svg?v=20261116-2">
-  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@d49c7ff4dc0544b5a0e95e2e0b36a8afe6d2a75b/assets/hero-dark.svg?v=20261116-2">
-  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@d49c7ff4dc0544b5a0e95e2e0b36a8afe6d2a75b/assets/hero-light.svg?v=20261116-2">
-  <img alt="penpen · 王帅鹏的 GitHub 主页头图：桌面工程、游戏开发与 AI Agent 三条技术路线" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@d49c7ff4dc0544b5a0e95e2e0b36a8afe6d2a75b/assets/hero-light.svg?v=20261116-2" width="100%">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark.svg?v=20261202">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light.svg?v=20261202">
+  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark.svg?v=20261202">
+  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261202">
+  <img alt="penpen · 王帅鹏的 GitHub 主页头图：独立开发者、浏览器 3D 游戏、实时交互与 AI 工作流" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261202" width="100%">
 </picture>
 
-<div align="center">
-
-**`ZH` 中文（默认）** · **`EN` [English →](./README.en.md)**
-
-[作品集主站](https://stdwang.github.io/penpenWeb/)（[国内直连](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K)） · [游戏橱窗](https://stdwang.github.io/)（[国内直连](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)） · [CSDN 博客](https://blog.csdn.net/qq_47898198) · [联系邮箱](mailto:1946262980@qq.com)
-
-<sub>国内直连入口由 WorkBuddy 托管，访问时请保留链接中的 <code>?sharecode=</code> 参数。</sub>
-
-</div>
-
----
-
-## 01 / 交互演示与网页游戏
-
-| 项目 | 核心能力与亮点 | 技术栈 | 访问入口 |
-| :--- | :--- | :--- | :--- |
-| **APEX · MotorcycleHMI** | 3D 摩托骑行与虚拟仪表台，含 CAN/DBC 信号解码、故障注入与诊断导出 | `Three.js` `CAN/DBC` | [试玩](https://stdwang.github.io/MotorcycleHMI/) · [国内](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ) · [源码](https://github.com/STDwang/MotorcycleHMI) |
-| **极速之巅 · APEX VELOCITY** | 浏览器 3D 赛车：自研车辆动力学、AI 对手、漂移双喷与四天气系统 | `Three.js` `WebGL2` `TS` | [试玩](https://stdwang.github.io/red_Apex/) · [源码](https://github.com/STDwang/red_Apex) |
-| **幽林余烬 · BLACKWOOD EMBER** | 369 KB 纯浏览器俯视角生存恐怖，射线视野锥阴影与程序化音频 | `WebGL2` `TS` `React` | [试玩](https://stdwang.github.io/Darkwood_Web/) · [源码](https://github.com/STDwang/Darkwood_Web) |
-| **游戏橱窗（合集）** | 收录 6 款可玩作品：3 款站内构建（含深海花园、黑暗童话等）与 3 款独立作品 | `WebGPU` `H5` | [橱窗](https://stdwang.github.io/) · [国内](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K) · [档案](https://stdwang.github.io/penpenWeb/games/) |
-
-> 说明：其中「黑暗童话」「喵饭家族争夺战」仅公开可玩构建（源码私有）；「深海花园（Deep Sea Garden）」仅在游戏橱窗展示。
-
----
-
-## 02 / 桌面工程与 AI 基础设施
-
-| 项目 | 核心能力与亮点 | 技术栈 | 访问入口 |
-| :--- | :--- | :--- | :--- |
-| **GPUView** | 性能可视化学习项目：百万级事件时间线、异步快照、PresentMon CSV 分析 | `C++17` `Qt 6 Widgets` | [源码](https://github.com/STDwang/GPUView) · [截图](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [案例](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md) |
-| **penpenWeb** | 个人工程作品集主站，含案例研究、个人实验室、游戏档案与发布验证记录 | `Next.js` `TypeScript` | [访问](https://stdwang.github.io/penpenWeb/) · [国内](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K) · [源码](https://github.com/STDwang/penpenWeb) |
-| **real-talk** | 证据优先、反迎合的 Agent Skill：立项前自动盘点本地资产、查重开源与市场数据 | `Python` `Agent Skill` | [源码](https://github.com/STDwang/real-talk) |
-
----
-
-## 03 / 技术栈与工具链
-
-| 方向 | 常用技术与工具 |
-| :--- | :--- |
-| **桌面与系统工程** | `C++17` · `Qt Widgets` · `QML` · `CMake` · `TWAIN` |
-| **实时渲染与游戏** | `Three.js` · `WebGL2` · `WebGPU` · `Godot 4` · `Blender` · `Cocos` |
-| **Web 与自动化** | `TypeScript` · `Next.js` · `Python` · `GitHub Actions` |
-| **AI 工程工作流** | `Local Codex` · `Antigravity` · `WorkBuddy` · `Skill` · `MCP` |
-
----
-
-## 04 / 统计与联系
-
-<div align="center">
-
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=STDwang&hide_border=true&locale=zh_CN" width="48%">
-<img alt="Contribution Graph" src="https://ghchart.rshah.org/D74716/STDwang" width="48%">
+<p align="center">
+  <strong>ZH 中文</strong> · <a href="./README.en.md">EN English</a>
+  &nbsp;&nbsp;│&nbsp;&nbsp;
+  <a href="https://stdwang.github.io/"><strong>游戏橱窗</strong></a> ·
+  <a href="https://stdwang.github.io/penpenWeb/">作品集主站</a> ·
+  <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> ·
+  <a href="https://blog.csdn.net/qq_47898198">CSDN</a> ·
+  <a href="mailto:1946262980@qq.com">Email</a>
+</p>
 
 <br/>
 
-![Visitors](https://komarev.com/ghpvc/?username=STDwang&style=flat-square&color=D74716)
+## 01 / FEATURED PLAYABLE · 可玩作品橱窗
 
-</div>
+> 点击任意封面即可在浏览器直接试玩，无需下载安装。
 
-<!-- HUMAN-READABLE-PROFILE:END -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/red_Apex/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/red-apex.webp" alt="极速之巅 · APEX VELOCITY" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>01 · 极速之巅 · APEX VELOCITY</strong><br/>
+      <sub>浏览器 3D 街机赛车：自研车辆物理动力学、AI 对手竞速、漂移集气双喷与四天气系统。</sub><br/><br/>
+      <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/><br/>
+      <a href="https://stdwang.github.io/red_Apex/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/red_Apex">源码</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/Darkwood_Web/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/darkwood-ember.webp" alt="幽林余烬 · BLACKWOOD EMBER" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>02 · 幽林余烬 · BLACKWOOD EMBER</strong><br/>
+      <sub>369 KB 纯浏览器俯视角生存恐怖引擎：2D 射线视野锥阴影、法线光照与程序化音频。</sub><br/><br/>
+      <code>WebGL2</code> <code>TypeScript</code> <code>React</code><br/><br/>
+      <a href="https://stdwang.github.io/Darkwood_Web/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Darkwood_Web">源码</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/MotorcycleHMI/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/motorcycle-hmi.webp" alt="APEX · MotorcycleHMI" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>03 · APEX · MotorcycleHMI</strong><br/>
+      <sub>第一人称 3D 摩托骑行与虚拟 TFT 仪表台：CAN/DBC 实时解码、故障注入与诊断导出。</sub><br/><br/>
+      <code>Three.js</code> <code>CAN/DBC</code> <code>JavaScript</code><br/><br/>
+      <a href="https://stdwang.github.io/MotorcycleHMI/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ">国内镜像</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/MotorcycleHMI">源码</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/deep-sea-garden/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/deep-sea-garden.webp" alt="深海花园 · DEEP SEA GARDEN" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>04 · 深海花园 · DEEP SEA GARDEN</strong><br/>
+      <sub>零外部贴图与模型：基于 WebGPU / WGSL 与 WebAudio 实时程序化生成的深海探索体验。</sub><br/><br/>
+      <code>WebGPU</code> <code>WGSL</code> <code>WebAudio</code><br/><br/>
+      <a href="https://stdwang.github.io/deep-sea-garden/"><strong>▶ 立即体验</strong></a> &nbsp;·&nbsp; <a href="https://stdwang.github.io/">游戏橱窗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <sub>更多作品（含《黑暗童话》《喵饭家族争夺战》等共 6 款）→ <a href="https://stdwang.github.io/"><strong>完整游戏橱窗 ↗</strong></a> · <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> · <a href="https://stdwang.github.io/penpenWeb/games/">游戏档案</a></sub>
+</p>
+
+<br/>
+
+## 02 / SYSTEMS & AI LAB · 工程底盘与 AI 工具
+
+<table>
+  <tr>
+    <td width="38%" valign="middle">
+      <a href="https://github.com/STDwang/GPUView">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/GPUView@main/assets/screenshots/compact-150.png" alt="GPUView 性能时间线截图" width="100%" />
+      </a>
+    </td>
+    <td width="62%" valign="top">
+      <strong>GPUView</strong> &nbsp;<code>C++17</code> <code>Qt 6 Widgets</code><br/>
+      <sub>桌面性能可视化实践：百万级事件时间线渲染、异步快照、精确选区统计与 PresentMon CSV 分析。</sub><br/><br/>
+      <a href="https://github.com/STDwang/GPUView">源码</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md">工程案例笔记</a>
+      <br/><br/>
+      <strong>real-talk</strong> &nbsp;<code>Python</code> <code>Agent Skill</code><br/>
+      <sub>证据优先、反迎合的开源立项评估技能：写代码前自动盘点本地工具、查重开源替代并调研真实市场数据。</sub><br/><br/>
+      <a href="https://github.com/STDwang/real-talk">源码与安装</a>
+      <br/><br/>
+      <strong>penpenWeb</strong> &nbsp;<code>Next.js</code> <code>TypeScript</code><br/>
+      <sub>个人工程作品集主站，完整沉淀技术案例研究、实验室与游戏发布记录。</sub><br/><br/>
+      <a href="https://stdwang.github.io/penpenWeb/">在线访问</a> &nbsp;·&nbsp; <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K">国内直连</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">源码</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 03 / CRAFT & STACK · 技术栈与创作方式
+
+| 方向 | 核心技术与常用工具 |
+| :--- | :--- |
+| **实时渲染与游戏** | `Three.js` · `WebGL2` · `WebGPU` · `WGSL` · `WebAudio` · `Cocos` · `Godot 4` |
+| **桌面与系统工程** | `C++17` · `Qt 6 Widgets` · `QML` · `CMake` · `CAN/DBC` |
+| **Web 与自动化交付** | `TypeScript` · `Next.js` · `React` · `Python` · `GitHub Actions` |
+| **AI 工程工作流** | `Antigravity` · `Codex` · `WorkBuddy` · `Agent Skills` · `MCP` |
+
+<br/>
 
 ---
 
-<picture>
-  <source media="(max-width: 700px)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/reader-split-mobile.svg?v=20261116">
-  <img alt="阅读区分界：上方是给人类看的故事与作品，下方是给 AI Agent 读的结构化档案" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/reader-split.svg?v=20261116" width="100%">
-</picture>
+<p align="center">
+  <strong>欢迎交流独立游戏、WebGL / 3D 交互、桌面可视化与 AI 工程合作</strong><br/>
+  <sub><a href="mailto:1946262980@qq.com">1946262980@qq.com</a> · <a href="https://stdwang.github.io/">游戏橱窗</a> · <a href="https://stdwang.github.io/penpenWeb/">作品集</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN 博客</a></sub>
+</p>
 
+<!-- HUMAN-READABLE-PROFILE:END -->
 <!-- AI-READER-ZONE:START -->
-
-<div align="center">
-
-### `AI / AGENT ZONE`
-
-**人类阅读区到此结束。** 以下是给 AI Agent、爬虫与程序使用的文件索引，不是主页正文。
-
-[`AI.md`](./AI.md)　·　[`AI.en.md`](./AI.en.md)　·　[`ai/profile.yaml`](./ai/profile.yaml)　·　[`llms.txt`](./llms.txt)
-
-[`EN` 切换到英文主页 →](./README.en.md)
-
-</div>
-
-<details>
-<summary><b>展开：机器阅读协议</b></summary>
-
-<br>
-
-> **Canonical source:** [`ai/profile.yaml`](./ai/profile.yaml)
->
-> `README.md` 与 `README.en.md` 是面向人类的视觉 / 叙事版本，**不要**把排版文案当作结构化字段。源码中以 `HUMAN-READABLE-PROFILE` 与 `AI-READER-ZONE` 注释标记两类阅读边界。
-
-| 文件 | 读者与用途 |
-| :-- | :-- |
-| [`AI.md`](./AI.md) | **AI Agent（中文）** · 阅读顺序、字段优先级、禁止推断规则 |
-| [`AI.en.md`](./AI.en.md) | **AI Agent（英文）** · 阅读顺序、字段优先级、禁止推断规则 |
-| [`ai/profile.yaml`](./ai/profile.yaml) | **AI / 程序** · 唯一权威的结构化公开档案 |
-| [`llms.txt`](./llms.txt) | **AI / 爬虫** · 机器可读文件与在线演示的发现索引 |
-| [`README.md`](./README.md) | **人类（中文默认）** · 项目说明与访问入口 |
-| [`README.en.md`](./README.en.md) | **人类（英文）** · 项目说明与访问入口 |
-
-- 只使用公开资料；不推测城市、电话、学历、雇主、薪资或私有仓库内容。
-- 引用项目时以 YAML 中的 `projects[].repository` / `projects[].demo` / `projects[].demo_status` 为准。
-- 深海花园项目由本人原创，WebGPU 实时生成，源码公开。
-- 两款源码私有游戏不是开源项目，请勿误述。
-
-</details>
-
+<p align="center">
+  <sub>For AI Agents & Crawlers: <a href="./ai/profile.yaml">ai/profile.yaml</a> · <a href="./AI.md">AI.md</a> · <a href="./AI.en.md">AI.en.md</a> · <a href="./llms.txt">llms.txt</a></sub>
+</p>
 <!-- AI-READER-ZONE:END -->
-
-
-<!-- BossAndCompany:begin -->
-## BossAndCompany 工作入口
-
-本仓库是个人公司的公开主页入口。公开项目与展示以本页及 [作品集主站](https://stdwang.github.io/penpenWeb/) 为准；Boss 私密档案、公司空间、工作事件、本地 checkout 身份和凭证不进入公开仓库。
-
-项目身份统一使用 `owner/repo`。多个本地 checkout 与 AI Harness 可以协作同一个项目：各自只追加独立工作区登记和事件，由明确协调者维护唯一任务快照。后续接手者应先读取项目规则与公司空间中的最新状态。
-
-个人公司管理由本仓库的 WorkBuddy 技能 `boss-and-company` v4 执行。自动化能力（只读刷新、提交留痕、严格公开的状况投影）均由用户在私有档案中的开关控制，默认不写入、不外发；网站复用与改动同样按用户当前决定执行。
-<!-- BossAndCompany:end -->

@@ -1,60 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title">
   <title id="title">penpen · 王帅鹏的 GitHub 主页头图</title>
-  <desc id="desc">暖黑工程蓝图风格头图，左侧为大字姓名与定位，右侧为桌面工程、游戏开发、AI Agent 三条技术路线组成的关系图。</desc>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#F4EEE5" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="dots-dark-zh" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#F4EFE6" fill-opacity="0.045"/>
     </pattern>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#FF6330" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#FF6330" stop-opacity="0"/>
+    <radialGradient id="glow-dark-zh" cx="82%" cy="22%" r="55%">
+      <stop offset="0" stop-color="#EB5A28" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#EB5A28" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .mono { font-family: 'Cascadia Code','JetBrains Mono',Consolas,'Microsoft YaHei',monospace; }
-      .sans { font-family: 'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; }
+      .mono { font-family: 'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',monospace; }
+      .sans { font-family: 'Segoe UI','PingFang SC','Microsoft YaHei',-apple-system,sans-serif; }
     </style>
   </defs>
 
-  <rect width="1200" height="340" fill="#17130F"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
-  <ellipse cx="940" cy="168" rx="260" ry="190" fill="url(#glow)"/>
+  <!-- 基底卡片与微点阵 -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="#121110" stroke="#F4EFE6" stroke-opacity="0.12"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="url(#dots-dark-zh)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="url(#glow-dark-zh)"/>
 
-  <!-- blueprint corner marks -->
-  <g fill="none" stroke="#F4EEE5" stroke-opacity=".42" stroke-width="1.4">
-    <path d="M24 52V24h28"/><path d="M1176 52V24h-28"/>
-    <path d="M24 288v28h28"/><path d="M1176 288v28h-28"/>
+  <!-- 左侧竖向强调条 -->
+  <rect x="36" y="34" width="4" height="252" rx="2" fill="#EB5A28"/>
+
+  <!-- 顶部杂志刊头栏 -->
+  <text class="mono" x="62" y="50" font-size="12" font-weight="600" letter-spacing="2.5" fill="#787068">PORTFOLIO / 2026</text>
+  <line x1="62" y1="66" x2="770" y2="66" stroke="#F4EFE6" stroke-opacity="0.12"/>
+
+  <!-- 右上角在线试玩状态胶囊 -->
+  <g transform="translate(1016, 30)">
+    <rect x="0" y="0" width="148" height="28" rx="14" fill="#EB5A28" fill-opacity="0.14" stroke="#EB5A28" stroke-opacity="0.35"/>
+    <circle cx="18" cy="14" r="4" fill="#EB5A28">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text class="mono" x="31" y="18" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#EB5A28">浏览器即点即玩</text>
   </g>
-  <rect x="54" y="42" width="6" height="256" rx="3" fill="#FF6330"/>
 
-  <!-- masthead -->
-  <text class="mono" x="88" y="55" font-size="12" letter-spacing="3" fill="#F4EEE5" fill-opacity=".62">PUBLIC PROFILE / 2026</text>
-  <text class="mono" x="1115" y="55" text-anchor="end" font-size="12" letter-spacing="2" fill="#F4EEE5" fill-opacity=".62">HUMAN × MACHINE READABLE</text>
-  <path d="M88 68H640" stroke="#F4EEE5" stroke-opacity=".18"/>
-  <path d="M720 68H1115" stroke="#F4EEE5" stroke-opacity=".18"/>
+  <!-- 主标题区 -->
+  <text class="mono" x="60" y="156" font-size="78" font-weight="800" letter-spacing="-3" fill="#F4EFE6">PEN<tspan fill="#EB5A28">PEN</tspan></text>
+  <text class="sans" x="342" y="151" font-size="18" font-weight="600" letter-spacing="0.8" fill="#A69C92">王帅鹏 · @STDwang</text>
 
-  <!-- display name -->
-  <text class="mono" x="86" y="159" font-size="104" font-weight="800" letter-spacing="-5" fill="#F4EEE5">PEN<tspan fill="#FF6330">PEN</tspan></text>
-  <text class="sans" x="92" y="198" font-size="21" font-weight="600" letter-spacing="4" fill="#F4EEE5">王帅鹏 / 盆盆</text>
-  <path d="M90 221H650" stroke="#FF6330" stroke-width="2"/>
-  <path d="M90 229H380" stroke="#F4EEE5" stroke-opacity=".22"/>
-  <text class="mono" x="90" y="264" font-size="13" letter-spacing="1" fill="#C8BEB1">C++ / Qt 桌面开发　·　Godot + Blender 游戏开发　·　AI Agent 工作流</text>
+  <!-- 定位与副标语 -->
+  <text class="sans" x="62" y="206" font-size="19.5" font-weight="600" fill="#F4EFE6">独立开发者 · 浏览器 3D 游戏 · 实时交互与 AI 工作流</text>
+  <text class="sans" x="62" y="242" font-size="14" fill="#A69C92">以 C++ / Qt 工程化为底盘，把实时渲染与 AI 编排做成点开就能玩的作品。</text>
 
-  <!-- right-side capability diagram -->
-  <g transform="translate(0 0)">
-    <circle cx="940" cy="173" r="126" fill="none" stroke="#F4EEE5" stroke-opacity=".28"/>
-    <circle cx="940" cy="173" r="91" fill="none" stroke="#F4EEE5" stroke-opacity=".18" stroke-dasharray="4 8"/>
-    <circle cx="940" cy="173" r="55" fill="#17130F" fill-opacity=".72" stroke="#FF6330" stroke-opacity=".72" stroke-width="1.5"/>
-    <path d="M940 47V299M814 173H1066" stroke="#F4EEE5" stroke-opacity=".12" stroke-dasharray="3 7"/>
-    <path d="M940 173L940 47M940 173L831 236M940 173L1049 236" stroke="#FF6330" stroke-opacity=".54" stroke-width="1.4"/>
-    <g fill="#FF6330">
-      <circle cx="940" cy="47" r="5"/><circle cx="831" cy="236" r="5"/><circle cx="1049" cy="236" r="5"/>
-    </g>
-    <g fill="#F4EEE5" fill-opacity=".92">
-      <circle cx="940" cy="47" r="2"/><circle cx="831" cy="236" r="2"/><circle cx="1049" cy="236" r="2"/>
-    </g>
-    <text class="mono" x="940" y="181" text-anchor="middle" font-size="21" font-weight="700" fill="#F4EEE5">P/</text>
-    <text class="mono" x="940" y="34" text-anchor="middle" font-size="11" letter-spacing="2" fill="#F4EEE5" fill-opacity=".82">DESKTOP</text>
-    <text class="mono" x="812" y="265" text-anchor="middle" font-size="11" letter-spacing="2" fill="#F4EEE5" fill-opacity=".82">GAMES</text>
-    <text class="mono" x="1068" y="265" text-anchor="middle" font-size="11" letter-spacing="2" fill="#F4EEE5" fill-opacity=".82">AGENTS</text>
+  <!-- 底部坐标注脚 -->
+  <line x1="62" y1="268" x2="770" y2="268" stroke="#F4EFE6" stroke-opacity="0.12"/>
+  <text class="mono" x="62" y="288" font-size="11.5" letter-spacing="1.5" fill="#787068">GAMES · INTERACTIVE DEMOS · DESKTOP SYSTEMS · AI TOOLING</text>
+
+  <!-- 右侧杂志索引信息卡 -->
+  <g transform="translate(812, 76)">
+    <rect x="0" y="0" width="352" height="212" rx="12" fill="#1B1917" stroke="#F4EFE6" stroke-opacity="0.12"/>
+
+    <!-- Row 1 -->
+    <text class="mono" x="24" y="42" font-size="22" font-weight="800" fill="#EB5A28">06</text>
+    <text class="sans" x="136" y="34" font-size="13.5" font-weight="600" fill="#F4EFE6">在线可玩作品</text>
+    <text class="mono" x="136" y="53" font-size="11" fill="#A69C92">WebGL2 · Three.js · WebGPU</text>
+
+    <line x1="20" y1="72" x2="332" y2="72" stroke="#F4EFE6" stroke-opacity="0.12"/>
+
+    <!-- Row 2 -->
+    <text class="mono" x="24" y="111" font-size="18.5" font-weight="800" fill="#F4EFE6">369 KB</text>
+    <text class="sans" x="136" y="104" font-size="13.5" font-weight="600" fill="#F4EFE6">轻量原生体验</text>
+    <text class="mono" x="136" y="123" font-size="11" fill="#A69C92">极速加载 · 程序化渲染与音频</text>
+
+    <line x1="20" y1="142" x2="332" y2="142" stroke="#F4EFE6" stroke-opacity="0.12"/>
+
+    <!-- Row 3 -->
+    <text class="mono" x="24" y="181" font-size="17.5" font-weight="800" fill="#F4EFE6">C++ / AI</text>
+    <text class="sans" x="136" y="174" font-size="13.5" font-weight="600" fill="#F4EFE6">工程与工具链</text>
+    <text class="mono" x="136" y="193" font-size="11" fill="#A69C92">Qt 6 · TypeScript · Agent Skill</text>
   </g>
 </svg>
