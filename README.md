@@ -11,104 +11,63 @@
 
 <div align="center">
 
-**`ZH` 中文 · 默认**　·　**`EN` [English →](./README.en.md)**
+**`ZH` 中文（默认）** · **`EN` [English →](./README.en.md)**
 
-[作品集](https://stdwang.github.io/penpenWeb/)　·　[游戏橱窗](https://stdwang.github.io/)　·　[技术博客](https://blog.csdn.net/qq_47898198)　·　[邮箱](mailto:1946262980@qq.com)
+[作品集主站](https://stdwang.github.io/penpenWeb/)（[国内直连](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K)） · [游戏橱窗](https://stdwang.github.io/)（[国内直连](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)） · [CSDN 博客](https://blog.csdn.net/qq_47898198) · [联系邮箱](mailto:1946262980@qq.com)
 
-作品与演示见下方　·　AI 结构化档案位于底部
+<sub>国内直连入口由 WorkBuddy 托管，访问时请保留链接中的 <code>?sharecode=</code> 参数。</sub>
 
 </div>
 
-## 01 / 项目演示
+---
 
-### APEX · MotorcycleHMI
+## 01 / 交互演示与网页游戏
 
-`Three.js` · `CAN / DBC` · `HMI`
+| 项目 | 核心能力与亮点 | 技术栈 | 访问入口 |
+| :--- | :--- | :--- | :--- |
+| **APEX · MotorcycleHMI** | 3D 摩托骑行与虚拟仪表台，含 CAN/DBC 信号解码、故障注入与诊断导出 | `Three.js` `CAN/DBC` | [试玩](https://stdwang.github.io/MotorcycleHMI/) · [国内](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ) · [源码](https://github.com/STDwang/MotorcycleHMI) |
+| **极速之巅 · APEX VELOCITY** | 浏览器 3D 赛车：自研车辆动力学、AI 对手、漂移双喷与四天气系统 | `Three.js` `WebGL2` `TS` | [试玩](https://stdwang.github.io/red_Apex/) · [源码](https://github.com/STDwang/red_Apex) |
+| **幽林余烬 · BLACKWOOD EMBER** | 369 KB 纯浏览器俯视角生存恐怖，射线视野锥阴影与程序化音频 | `WebGL2` `TS` `React` | [试玩](https://stdwang.github.io/Darkwood_Web/) · [源码](https://github.com/STDwang/Darkwood_Web) |
+| **游戏橱窗（合集）** | 收录 6 款可玩作品：3 款站内构建（含深海花园、黑暗童话等）与 3 款独立作品 | `WebGPU` `H5` | [橱窗](https://stdwang.github.io/) · [国内](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K) · [档案](https://stdwang.github.io/penpenWeb/games/) |
 
-浏览器 3D 摩托骑行与仪表实验台，包含比赛、自由练习、CAN 信号解码、故障注入和诊断导出。
+> 说明：其中「黑暗童话」「喵饭家族争夺战」仅公开可玩构建（源码私有）；「深海花园（Deep Sea Garden）」仅在游戏橱窗展示。
 
-**[在线试玩](https://stdwang.github.io/MotorcycleHMI/) · [项目源码](https://github.com/STDwang/MotorcycleHMI)**<br>
-[国内备用入口](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ)
+---
 
-### 极速之巅 · APEX VELOCITY
+## 02 / 桌面工程与 AI 基础设施
 
-`Three.js` · `WebGL2` · `TypeScript`
+| 项目 | 核心能力与亮点 | 技术栈 | 访问入口 |
+| :--- | :--- | :--- | :--- |
+| **GPUView** | 性能可视化学习项目：百万级事件时间线、异步快照、PresentMon CSV 分析 | `C++17` `Qt 6 Widgets` | [源码](https://github.com/STDwang/GPUView) · [截图](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [案例](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md) |
+| **penpenWeb** | 个人工程作品集主站，含案例研究、个人实验室、游戏档案与发布验证记录 | `Next.js` `TypeScript` | [访问](https://stdwang.github.io/penpenWeb/) · [国内](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K) · [源码](https://github.com/STDwang/penpenWeb) |
+| **real-talk** | 证据优先、反迎合的 Agent Skill：立项前自动盘点本地资产、查重开源与市场数据 | `Python` `Agent Skill` | [源码](https://github.com/STDwang/real-talk) |
+| **BossAndCompany** | 跨 AI 平台的项目协作协议：维护任务快照与交接记录，严格隔离公私档案 | `Python` `Agent Skill` | [源码](https://github.com/STDwang/BossAndCompany) · [文档](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md) |
 
-浏览器 3D 赛车：自研车辆动力学与 AI 对手，漂移集气、双喷与氮气冲线；四机位、四天气，触屏设备自动适配虚拟按键。
+---
 
-**[在线试玩](https://stdwang.github.io/red_Apex/) · [项目源码](https://github.com/STDwang/red_Apex)**
+## 03 / 技术栈与工具链
 
-### 幽林余烬 · BLACKWOOD EMBER
+| 方向 | 常用技术与工具 |
+| :--- | :--- |
+| **桌面与系统工程** | `C++17` · `Qt Widgets` · `QML` · `CMake` · `TWAIN` |
+| **实时渲染与游戏** | `Three.js` · `WebGL2` · `WebGPU` · `Godot 4` · `Blender` · `Cocos` |
+| **Web 与自动化** | `TypeScript` · `Next.js` · `Python` · `GitHub Actions` |
+| **AI 工程工作流** | `Local Codex` · `Antigravity` · `WorkBuddy` · `Skill` · `MCP` |
 
-`TypeScript` · `WebGL2` · `React`
+---
 
-369 KB 纯浏览器俯视角生存恐怖：白昼搜刮，黑夜在手电锥光与实时阴影中坚守庇护所；视野锥内外的双重法则让敌人藏于黑暗。
+## 04 / 统计与联系
 
-**[在线试玩](https://stdwang.github.io/Darkwood_Web/) · [项目源码](https://github.com/STDwang/Darkwood_Web)**
+<div align="center">
 
-### 游戏橱窗
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=STDwang&hide_border=true&locale=zh_CN" width="48%">
+<img alt="Contribution Graph" src="https://ghchart.rshah.org/D74716/STDwang" width="48%">
 
-收录 6 款游戏：3 款站内构建，以及独立部署的 APEX 摩托 HMI、极速之巅与幽林余烬。其中「黑暗童话」「喵饭家族争夺战」仅公开可玩构建，源码不公开；「深海花园」只在游戏橱窗展示，不列为独立项目。
-
-**[打开游戏橱窗](https://stdwang.github.io/) · [查看游戏档案](https://stdwang.github.io/penpenWeb/games/)**<br>
-[国内备用入口](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)
-
-> 国内备用入口需保留链接中的 `?sharecode=` 参数。
-
-## 02 / 工程与系统
-
-### GPUView
-
-`C++17` · `Qt 6 Widgets`
-
-性能可视化学习项目，已实现百万教学事件时间线、异步快照、选区统计与 PresentMon CSV 分析；不是完整 GPU Profiler。
-
-**[项目源码](https://github.com/STDwang/GPUView) · [界面截图](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [技术案例](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md)**
-
-### penpenWeb
-
-`Next.js` · `TypeScript`
-
-个人作品集，包含工程案例、实验室、游戏档案、实际页面截图与发布验证记录。
-
-**[访问作品集](https://stdwang.github.io/penpenWeb/) · [项目源码](https://github.com/STDwang/penpenWeb) · [发布记录](https://github.com/STDwang/penpenWeb/blob/main/docs/09-release.md)**<br>
-[国内备用入口](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K)
-
-### BossAndCompany
-
-`Python` · `Agent Skill`
-
-跨 AI 平台的项目协作协议，用于保存项目上下文、任务快照和交接记录，并区分公开资料与私有档案。
-
-**[项目源码](https://github.com/STDwang/BossAndCompany) · [开发文档](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md)**
-
-## 03 / 工具链
-
-| 方向 | 工具 |
-| :-- | :-- |
-| 桌面与系统 | `C++` · `Qt Widgets` · `QML` · `CMake` · `TWAIN` |
-| 实时交互与 3D | `Three.js` · `Godot 4` · `Blender` · `Cocos` |
-| Web 与自动化 | `TypeScript` · `Next.js` · `Python` · `GitHub Pages` |
-| AI 工具 | `Local Codex` · `WorkBuddy` · `DeepSeek` · `Skill` · `MCP` |
-
-## 04 / 联系
-
-技术博客：[CSDN](https://blog.csdn.net/qq_47898198)<br>
-邮箱：[1946262980@qq.com](mailto:1946262980@qq.com)
-
-<details>
-<summary>贡献与访问量</summary>
-
-<br>
-
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=STDwang&hide_border=true&locale=zh_CN" width="49%">
-<img alt="Contribution Graph" src="https://ghchart.rshah.org/D74716/STDwang" width="49%">
-
-<br>
+<br/>
 
 ![Visitors](https://komarev.com/ghpvc/?username=STDwang&style=flat-square&color=D74716)
 
-</details>
+</div>
 
 <!-- HUMAN-READABLE-PROFILE:END -->
 

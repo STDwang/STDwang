@@ -19,8 +19,9 @@
 ## Live demos
 
 - [APEX · MotorcycleHMI](https://stdwang.github.io/MotorcycleHMI/): interactive 3D motorcycle riding and realtime CAN / HMI laboratory.
-- [Deep Sea Garden](https://stdwang.github.io/deep-sea-garden/): WebGPU procedurally generated underwater world with survey tasks.
-- [Game portal](https://stdwang.github.io/): four-game portal with three in-portal builds and APEX as an independently deployed external game.
+- [APEX VELOCITY](https://stdwang.github.io/red_Apex/): browser 3D racer with custom vehicle dynamics, AI opponents and weather modes.
+- [BLACKWOOD EMBER](https://stdwang.github.io/Darkwood_Web/): 369 KB browser WebGL2 top-down survival horror engine.
+- [Game portal](https://stdwang.github.io/): six-game portal with three in-portal builds (including Deep Sea Garden) and three independently deployed titles.
 - [Game archive](https://stdwang.github.io/penpenWeb/games/): technical routes and playable entry points.
 - [GPUView preview](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png): actual application screenshot; no online demo is claimed.
 

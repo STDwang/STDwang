@@ -11,104 +11,63 @@
 
 <div align="center">
 
-**`ZH` [Chinese ←](./README.md)**　·　**`EN` English · current**
+**`ZH` [中文 ←](./README.md)** · **`EN` English (current)**
 
-[Portfolio](https://stdwang.github.io/penpenWeb/)　·　[Games](https://stdwang.github.io/)　·　[Blog](https://blog.csdn.net/qq_47898198)　·　[Email](mailto:1946262980@qq.com)
+[Portfolio](https://stdwang.github.io/penpenWeb/) ([China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K)) · [Game Portal](https://stdwang.github.io/) ([China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)) · [Blog](https://blog.csdn.net/qq_47898198) · [Email](mailto:1946262980@qq.com)
 
-Projects and demos below　·　Structured AI profile at the bottom
+<sub>Keep the <code>?sharecode=</code> parameter when using China mirror links.</sub>
 
 </div>
 
-## 01 / Playable projects
+---
 
-### APEX · MotorcycleHMI
+## 01 / Interactive Demos & Web Games
 
-`Three.js` · `CAN / DBC` · `HMI`
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **APEX · MotorcycleHMI** | Browser 3D motorcycle riding & virtual TFT HMI with CAN/DBC decoding & fault injection | `Three.js` `CAN/DBC` | [Play](https://stdwang.github.io/MotorcycleHMI/) · [Mirror](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ) · [Code](https://github.com/STDwang/MotorcycleHMI) |
+| **APEX VELOCITY** | Browser 3D racer with custom vehicle dynamics, AI opponents, drift nitro & weather modes | `Three.js` `WebGL2` `TS` | [Play](https://stdwang.github.io/red_Apex/) · [Code](https://github.com/STDwang/red_Apex) |
+| **BLACKWOOD EMBER** | 369 KB browser top-down survival horror with raycast visibility cone & procedural audio | `WebGL2` `TS` `React` | [Play](https://stdwang.github.io/Darkwood_Web/) · [Code](https://github.com/STDwang/Darkwood_Web) |
+| **Game Portal** | Six playable titles: three in-portal builds (incl. Deep Sea Garden) + three standalone games | `WebGPU` `H5` | [Portal](https://stdwang.github.io/) · [Mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K) · [Archive](https://stdwang.github.io/penpenWeb/games/) |
 
-Browser-based 3D motorcycle riding and instrument laboratory, including racing, free practice, CAN signal decoding, fault injection and diagnostic export.
+> Note: **Dark Fairy Tale** and **Meow Rice Family Feud** publish playable builds only (source is private). **Deep Sea Garden** is showcased in the portal only.
 
-**[Play online](https://stdwang.github.io/MotorcycleHMI/) · [Source code](https://github.com/STDwang/MotorcycleHMI)**<br>
-[China mirror](https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ)
+---
 
-### APEX VELOCITY
+## 02 / Desktop Engineering & AI Infrastructure
 
-`Three.js` · `WebGL2` · `TypeScript`
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **GPUView** | Performance visualization study: million-event timelines, async snapshots & PresentMon CSV | `C++17` `Qt 6 Widgets` | [Code](https://github.com/STDwang/GPUView) · [Screenshot](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [Casebook](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md) |
+| **penpenWeb** | Engineering portfolio featuring technical case studies, lab, game archive & release checks | `Next.js` `TypeScript` | [Site](https://stdwang.github.io/penpenWeb/) · [Mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K) · [Code](https://github.com/STDwang/penpenWeb) |
+| **real-talk** | Evidence-first, anti-sycophancy Agent Skill: scans local assets & OSS before building | `Python` `Agent Skill` | [Code](https://github.com/STDwang/real-talk) |
+| **BossAndCompany** | Cross-AI collaboration protocol preserving context & snapshots with public/private isolation | `Python` `Agent Skill` | [Code](https://github.com/STDwang/BossAndCompany) · [Docs](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md) |
 
-A browser 3D racer with custom vehicle dynamics and AI opponents: drift to charge nitro, chain boost jumps, switch between four cameras and weather modes, with on-screen controls on touch devices.
+---
 
-**[Play online](https://stdwang.github.io/red_Apex/) · [Source code](https://github.com/STDwang/red_Apex)**
-
-### BLACKWOOD EMBER
-
-`TypeScript` · `WebGL2` · `React`
-
-A 369 KB browser top-down survival horror: scavenge by day, hold the hideout under a flashlight cone at night. Enemies stay hidden in the dark and reveal themselves only through light or sound.
-
-**[Play online](https://stdwang.github.io/Darkwood_Web/) · [Source code](https://github.com/STDwang/Darkwood_Web)**
-
-### Game portal
-
-Six games: three in-portal builds plus three independently deployed titles (APEX Motorcycle HMI, APEX VELOCITY and BLACKWOOD EMBER). **Dark Fairy Tale** and **Meow Rice Family Feud** publish playable builds only; their source is private. **Deep Sea Garden** is showcased in the portal only and is not listed as a standalone project.
-
-**[Open game portal](https://stdwang.github.io/) · [View game archive](https://stdwang.github.io/penpenWeb/games/)**<br>
-[China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K)
-
-> Keep the `?sharecode=` parameter when using a China mirror link.
-
-## 02 / Engineering projects
-
-### GPUView
-
-`C++17` · `Qt 6 Widgets`
-
-A performance-visualization learning project with million-event teaching timelines, async snapshots, selection statistics and PresentMon CSV analysis. It is not a complete GPU profiler.
-
-**[Source code](https://github.com/STDwang/GPUView) · [Application screenshot](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png) · [Technical casebook](https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md)**
-
-### penpenWeb
-
-`Next.js` · `TypeScript`
-
-Personal portfolio with engineering case studies, a lab, game archives, real page captures and release verification records.
-
-**[Visit portfolio](https://stdwang.github.io/penpenWeb/) · [Source code](https://github.com/STDwang/penpenWeb) · [Release notes](https://github.com/STDwang/penpenWeb/blob/main/docs/09-release.md)**<br>
-[China mirror](https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K)
-
-### BossAndCompany
-
-`Python` · `Agent Skill`
-
-A cross-AI project collaboration protocol for preserving project context, task snapshots and handoffs while separating public information from private profiles.
-
-**[Source code](https://github.com/STDwang/BossAndCompany) · [Development guide](https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md)**
-
-## 03 / Tools
+## 03 / Tools & Stack
 
 | Area | Tools |
-| :-- | :-- |
-| Desktop and systems | `C++` · `Qt Widgets` · `QML` · `CMake` · `TWAIN` |
-| Realtime and 3D | `Three.js` · `Godot 4` · `Blender` · `Cocos` |
-| Web and automation | `TypeScript` · `Next.js` · `Python` · `GitHub Pages` |
-| AI tools | `Local Codex` · `WorkBuddy` · `DeepSeek` · `Skill` · `MCP` |
+| :--- | :--- |
+| **Desktop & Systems** | `C++17` · `Qt Widgets` · `QML` · `CMake` · `TWAIN` |
+| **Realtime & 3D** | `Three.js` · `WebGL2` · `WebGPU` · `Godot 4` · `Blender` · `Cocos` |
+| **Web & Automation** | `TypeScript` · `Next.js` · `Python` · `GitHub Actions` |
+| **AI Workflows** | `Local Codex` · `Antigravity` · `WorkBuddy` · `Skill` · `MCP` |
 
-## 04 / Contact
+---
 
-Blog: [CSDN](https://blog.csdn.net/qq_47898198)<br>
-Email: [1946262980@qq.com](mailto:1946262980@qq.com)
+## 04 / Activity & Contact
 
-<details>
-<summary>Contributions and profile views</summary>
+<div align="center">
 
-<br>
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=STDwang&hide_border=true&locale=en" width="48%">
+<img alt="Contribution Graph" src="https://ghchart.rshah.org/D74716/STDwang" width="48%">
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=STDwang&hide_border=true&locale=en" width="49%">
-<img alt="Contribution Graph" src="https://ghchart.rshah.org/D74716/STDwang" width="49%">
-
-<br>
+<br/>
 
 ![Visitors](https://komarev.com/ghpvc/?username=STDwang&style=flat-square&color=D74716)
 
-</details>
+</div>
 
 <!-- HUMAN-READABLE-PROFILE-EN:END -->
 

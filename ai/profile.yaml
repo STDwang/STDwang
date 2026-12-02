@@ -107,6 +107,13 @@ projects:
     preview: "https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png"
     casebook: "https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md"
     source_visibility: "public"
+  - id: "real_talk"
+    name: "real-talk"
+    category: "ai_assisted_engineering"
+    summary: "证据优先、反迎合的 Agent Skill（SKILL.md）：立项前扫描本地工具与技能，调研真实市场数据与开源替代方案"
+    stack: ["Python", "Agent Skill"]
+    repository: "https://github.com/STDwang/real-talk"
+    source_visibility: "public"
   - id: "boss_and_company"
     name: "BossAndCompany"
     category: "ai_assisted_engineering"
