@@ -82,7 +82,7 @@
       <strong>APEX VELOCITY</strong><br/>
       <sub>10MB browser 3D arcade racer with custom drift physics, AI rivals, nitro boost, and 4 weather modes.</sub><br/><br/>
       <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/>
-      <a href="https://stdwang.github.io/red-apex/"><strong>▶ Play Now</strong></a>
+      <a href="https://stdwang.github.io/red-apex/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/red_Apex">Source</a>
     </td>
   </tr>
   <tr>
