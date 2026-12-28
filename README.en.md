@@ -1,131 +1,145 @@
-<!-- AI_READER_NOTICE_EN: This is the English human-facing profile. Canonical machine data lives in ai/profile.yaml. Default language version: README.md (Chinese). -->
-<!-- HUMAN-READABLE-PROFILE-EN:START -->
+<!-- AI_READER_NOTICE: English human-facing profile. Chinese default: README.md. Canonical machine data: ai/profile.yaml. -->
+<!-- HUMAN-READABLE-PROFILE:START -->
 
-<picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark-en.svg?v=20261228">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light-en.svg?v=20261228">
-  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark-en.svg?v=20261228">
-  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261228">
-  <img alt="penpen · GitHub Profile Header: Indie Builder, Browser 3D Games, Real-Time Graphics & AI Workflows" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261228" width="100%">
-</picture>
+<div align="center">
+  <a href="https://penpen.kdns.fr/">
+    <img src="./assets/logo.webp" alt="penpen Logo" width="108" />
+  </a>
 
-<p align="center">
-  <a href="./README.md">ZH 中文</a> · <strong>EN English</strong>
-  &nbsp;&nbsp;│&nbsp;&nbsp;
-  <a href="https://stdwang.github.io/"><strong>Game Portal</strong></a> ·
-  <a href="https://penpen.kdns.fr/">Portfolio</a> ·
-  <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">China Mirror</a> ·
-  <a href="https://blog.csdn.net/qq_47898198">Blog</a> ·
-  <a href="mailto:emilycarterclaude@gmail.com">Email</a>
-</p>
+  <h1>penpen (AI)</h1>
 
-<br/>
+  <p>
+    <strong>Crafting Cozy Tiny Worlds with AI & Code · Desktop Pets · Browser 3D Games · Minitools</strong>
+  </p>
 
-## 01 / FEATURED PLAYABLE
+  <p>
+    <a href="https://penpen.kdns.fr/"><img src="https://img.shields.io/badge/Works_Hub-penpen.kdns.fr-6B8449?style=for-the-badge" alt="Penpen Hub" /></a>
+    <a href="https://pet.penpen.kdns.fr/index.html"><img src="https://img.shields.io/badge/Pet--Cursor-Play_Live_↗-586F3B?style=for-the-badge" alt="Pet-Cursor" /></a>
+    <a href="https://www.xiaohongshu.com/search_result?keyword=232909631"><img src="https://img.shields.io/badge/Xiaohongshu-232909631-E83B4B?style=for-the-badge" alt="Xiaohongshu" /></a>
+    <a href="https://www.douyin.com/search/%E7%9B%86%E7%9B%86"><img src="https://img.shields.io/badge/Douyin-penpen-181A24?style=for-the-badge" alt="Douyin" /></a>
+    <a href="https://x.com/penwsp"><img src="https://img.shields.io/badge/X-@penwsp-1A1D21?style=for-the-badge" alt="X" /></a>
+    <a href="mailto:emilycarterclaude@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-E8B94B?style=for-the-badge" alt="Email" /></a>
+  </p>
 
-> Click any cover to play directly in your browser — zero installs required.
+  <p>
+    <a href="./README.md">ZH 中文</a> · <strong>EN English</strong>
+    &nbsp;│&nbsp;
+    <code>15 Playable Works</code> · <code>97KB Underwater World</code> · <code>10MB Browser 3D Racer</code> · <code>369KB WebGL2 Horror Engine</code>
+  </p>
+</div>
+
+---
+
+## 🐾 01 · Flagship · Pet-Cursor
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://pet.penpen.kdns.fr/index.html">
+        <img src="./assets/pet-cursor.webp" alt="Pet-Cursor Desktop Pet" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3>Pet-Cursor · Cozy Cursor-Chasing Desktop Pets</h3>
+      <p>Invite <strong>12 dress-up pets</strong> that chase your cursor, bat yarn balls, and nap on your browser or desktop. Built with zero-framework Canvas 2.5D skeletal animation, plus an open Storybook Visual Lab.</p>
+      <p>
+        <code>Canvas 2.5D</code> <code>SDF Rigging</code> <code>WebAudio</code> <code>Windows / macOS</code>
+      </p>
+      <p>
+        <a href="https://pet.penpen.kdns.fr/index.html"><strong>▶ Play Online ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://pet.penpen.kdns.fr/poc-storybook.html">🎨 Storybook Lab</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/STDwang/Pet-Cursor-Desktop-Release">📦 Desktop Releases</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎮 02 · Playable Browser Games
+
+> Click any cover to play directly in the browser — full matrix at **[penpen.kdns.fr](https://penpen.kdns.fr/)** and **[Game Portal](https://stdwang.github.io/)**.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/red_Apex/">
+      <a href="https://stdwang.github.io/jiangnan/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/jiangnan.webp" alt="Pocket Jiangnan" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>Pocket Jiangnan</strong><br/>
+      <sub>Drop a stone on water and grow a rainy Jiangnan water town with bridges, boats, and warm lanterns.</sub><br/><br/>
+      <code>Three.js</code> <code>WebGL2</code><br/>
+      <a href="https://stdwang.github.io/jiangnan/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/towscaper">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/red-apex/">
         <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/red-apex.webp" alt="APEX VELOCITY" width="100%" />
       </a>
       <br/><br/>
-      <strong>01 · APEX VELOCITY</strong><br/>
-      <sub>Browser 3D arcade racer featuring custom vehicle dynamics, AI opponents, drift double-boost, and 4 weather modes.</sub><br/><br/>
-      <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/><br/>
-      <a href="https://stdwang.github.io/red_Apex/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/red_Apex">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/Darkwood_Web/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/darkwood-ember.webp" alt="BLACKWOOD EMBER" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>02 · BLACKWOOD EMBER</strong><br/>
-      <sub>369 KB pure-browser top-down survival horror engine: 2D raycast visibility cone, deferred normal lighting & procedural audio.</sub><br/><br/>
-      <code>WebGL2</code> <code>TypeScript</code> <code>React</code><br/><br/>
-      <a href="https://stdwang.github.io/Darkwood_Web/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Darkwood_Web">Source</a>
+      <strong>APEX VELOCITY</strong><br/>
+      <sub>10MB browser 3D arcade racer with custom drift physics, AI rivals, nitro boost, and 4 weather modes.</sub><br/><br/>
+      <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/>
+      <a href="https://stdwang.github.io/red-apex/"><strong>▶ Play Now</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/MotorcycleHMI/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/motorcycle-hmi.webp" alt="APEX · MotorcycleHMI" width="100%" />
+      <a href="https://stdwang.github.io/Darkwood_Web/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/darkwood-ember.webp" alt="Blackwood Ember" width="100%" />
       </a>
       <br/><br/>
-      <strong>03 · APEX · MotorcycleHMI</strong><br/>
-      <sub>First-person 3D motorcycle riding & virtual TFT cluster with live CAN/DBC decoding, fault injection & diagnostics export.</sub><br/><br/>
-      <code>Three.js</code> <code>CAN/DBC</code> <code>JavaScript</code><br/><br/>
-      <a href="https://stdwang.github.io/MotorcycleHMI/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ">Mirror</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/MotorcycleHMI">Source</a>
+      <strong>Blackwood Ember</strong><br/>
+      <sub>369 KB pure-browser top-down survival horror engine with 2D raycast visibility cones and procedural audio.</sub><br/><br/>
+      <code>WebGL2</code> <code>TypeScript</code> <code>369 KB</code><br/>
+      <a href="https://stdwang.github.io/Darkwood_Web/"><strong>▶ Play Now</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Darkwood_Web">Source</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://stdwang.github.io/deep-sea-garden/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/deep-sea-garden.webp" alt="DEEP SEA GARDEN" width="100%" />
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/deep-sea-garden.webp" alt="Deep Sea Garden" width="100%" />
       </a>
       <br/><br/>
-      <strong>04 · DEEP SEA GARDEN</strong><br/>
-      <sub>Zero external textures or meshes: a procedural underwater exploration experience powered by WebGPU / WGSL and WebAudio.</sub><br/><br/>
-      <code>WebGPU</code> <code>WGSL</code> <code>WebAudio</code><br/><br/>
-      <a href="https://stdwang.github.io/deep-sea-garden/"><strong>▶ Explore</strong></a> &nbsp;·&nbsp; <a href="https://stdwang.github.io/">Game Portal</a>
+      <strong>Deep Sea Garden</strong><br/>
+      <sub>Zero external textures or models — procedural underwater kelp forest powered by WebGPU / WGSL.</sub><br/><br/>
+      <code>WebGPU</code> <code>WGSL</code> <code>WebAudio</code><br/>
+      <a href="https://stdwang.github.io/deep-sea-garden/"><strong>▶ Explore</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Deep_Sea_Garden">Source</a>
     </td>
   </tr>
 </table>
 
 <p align="right">
-  <sub>More playable titles (6 games total, incl. Dark Fairy Tale & Meow Rice Family Feud) → <a href="https://stdwang.github.io/"><strong>Full Game Portal ↗</strong></a> · <a href="https://penpen.kdns.fr/">Archive</a></sub>
+  <sub>Plus APEX Motorcycle HMI, Dark Fairy Tale, MeowMatch & 7 Xiaohongshu minitools → <a href="https://penpen.kdns.fr/"><strong>Browse all at penpen.kdns.fr ↗</strong></a></sub>
 </p>
-
-<br/>
-
-## 02 / SYSTEMS & AI LAB
-
-<table>
-  <tr>
-    <td width="38%" valign="middle">
-      <a href="https://github.com/STDwang/GPUView">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/GPUView@main/assets/screenshots/compact-150.png" alt="GPUView Timeline Screenshot" width="100%" />
-      </a>
-    </td>
-    <td width="62%" valign="top">
-      <strong>GPUView</strong> &nbsp;<code>C++17</code> <code>Qt 6 Widgets</code><br/>
-      <sub>Desktop performance visualization study: million-event timeline rendering, async snapshots, and PresentMon CSV analysis.</sub><br/><br/>
-      <a href="https://github.com/STDwang/GPUView">Source</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md">Engineering Casebook</a>
-      <br/><br/>
-      <strong>real-talk</strong> &nbsp;<code>Python</code> <code>Agent Skill</code><br/>
-      <sub>Evidence-first, anti-sycophancy pre-commitment Agent Skill: audits local tooling, open-source alternatives & real market data before coding.</sub><br/><br/>
-      <a href="https://github.com/STDwang/real-talk">Source & Setup</a>
-      <br/><br/>
-      <strong>penpenWeb</strong> &nbsp;<code>Next.js</code> <code>TypeScript</code><br/>
-      <sub>Personal engineering portfolio documenting technical case studies, lab experiments, and game releases.</sub><br/><br/>
-      <a href="https://penpen.kdns.fr/">Live Site</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">Source</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 03 / CRAFT & STACK
-
-| Area | Core Tools & Technologies |
-| :--- | :--- |
-| **Realtime & 3D Games** | `Three.js` · `WebGL2` · `WebGPU` · `WGSL` · `WebAudio` · `Cocos` · `Godot 4` |
-| **Desktop & Systems** | `C++17` · `Qt 6 Widgets` · `QML` · `CMake` · `CAN/DBC` |
-| **Web & Delivery** | `TypeScript` · `Next.js` · `React` · `Python` · `GitHub Actions` |
-| **AI Workflows** | `Antigravity` · `Codex` · `WorkBuddy` · `Agent Skills` · `MCP` |
-
-<br/>
 
 ---
 
-<p align="center">
-  <strong>Open to indie game collabs, WebGL / 3D interactive projects & AI workflow engineering</strong><br/>
-  <sub><a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a> · <a href="https://stdwang.github.io/">Game Portal</a> · <a href="https://penpen.kdns.fr/">Portfolio</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN Blog</a></sub>
-</p>
+## 🛠️ 03 · Open-Source Tools & Engineering
 
-<!-- HUMAN-READABLE-PROFILE-EN:END -->
-<!-- AI-READER-ZONE-EN:START -->
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[Micro-landscape](https://github.com/STDwang/Micro-landscape)** | `Tauri v2` `Three.js` `WebGPU` | Open-source native desktop ecological terrarium & OBS overlay |
+| **[GPUView](https://github.com/STDwang/GPUView)** | `C++17` `Qt 6 Widgets` | Million-event performance timeline visualizer & PresentMon CSV analyzer |
+| **[real-talk](https://github.com/STDwang/real-talk)** | `Agent Skill` `Python` | Evidence-first, anti-sycophancy project evaluation skill for coding agents |
+| **[MotorcycleHMI](https://github.com/STDwang/MotorcycleHMI)** | `Three.js` `CAN/DBC` | First-person 3D motorcycle riding with live virtual TFT cluster ([Play](https://stdwang.github.io/MotorcycleHMI/)) |
+| **[ImagePlayer](https://github.com/STDwang/ImagePlayer)** | `C++` `Qt` | Multi-view image comparison viewer (Public Domain) |
+
+---
+
+<div align="center">
+  <strong>Open for indie game, WebGL / WebGPU, desktop interaction & AI engineering collaborations</strong><br/>
+  <sub>
+    <a href="https://penpen.kdns.fr/">penpen.kdns.fr</a> ·
+    <a href="https://pet.penpen.kdns.fr/">Pet-Cursor</a> ·
+    <a href="https://x.com/penwsp">X @penwsp</a> ·
+    <a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a>
+  </sub>
+</div>
+
+<!-- HUMAN-READABLE-PROFILE:END -->
+<!-- AI-READER-ZONE:START -->
 <p align="center">
-  <sub>For AI Agents & Crawlers: <a href="./ai/profile.yaml">ai/profile.yaml</a> · <a href="./AI.en.md">AI.en.md</a> · <a href="./AI.md">AI.md</a> · <a href="./llms.txt">llms.txt</a></sub>
+  <sub>For AI Agents & Crawlers: <a href="./ai/profile.yaml">ai/profile.yaml</a> · <a href="./AI.md">AI.md</a> · <a href="./AI.en.md">AI.en.md</a> · <a href="./llms.txt">llms.txt</a></sub>
 </p>
-<!-- AI-READER-ZONE-EN:END -->
+<!-- AI-READER-ZONE:END -->

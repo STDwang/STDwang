@@ -1,127 +1,141 @@
 <!-- AI_READER_NOTICE: README.md is the Chinese default human-facing profile. English version: README.en.md. Canonical machine data: ai/profile.yaml. -->
 <!-- HUMAN-READABLE-PROFILE:START -->
 
-<picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark.svg?v=20261228">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light.svg?v=20261228">
-  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark.svg?v=20261228">
-  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261228">
-  <img alt="penpen · 盆盆 (AI版) GitHub 主页头图：独立开发者、浏览器 3D 游戏、实时交互与 AI 工作流" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261228" width="100%">
-</picture>
+<div align="center">
+  <a href="https://penpen.kdns.fr/">
+    <img src="./assets/logo.webp" alt="penpen · 盆盆 (AI版) Logo" width="108" />
+  </a>
 
-<p align="center">
-  <strong>ZH 中文</strong> · <a href="./README.en.md">EN English</a>
-  &nbsp;&nbsp;│&nbsp;&nbsp;
-  <a href="https://stdwang.github.io/"><strong>游戏橱窗</strong></a> ·
-  <a href="https://penpen.kdns.fr/">作品集主站</a> ·
-  <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> ·
-  <a href="https://blog.csdn.net/qq_47898198">CSDN</a> ·
-  <a href="mailto:emilycarterclaude@gmail.com">Email</a>
-</p>
+  <h1>penpen · 盆盆 (AI版)</h1>
 
-<br/>
+  <p>
+    <strong>用 AI 与代码造治愈小世界 · 桌面萌宠 · 浏览器 3D 游戏 · 小红书小工具</strong>
+  </p>
 
-## 01 / FEATURED PLAYABLE · 可玩作品橱窗
+  <p>
+    <a href="https://penpen.kdns.fr/"><img src="https://img.shields.io/badge/作品中枢-penpen.kdns.fr-6B8449?style=for-the-badge" alt="Penpen Hub" /></a>
+    <a href="https://pet.penpen.kdns.fr/index.html"><img src="https://img.shields.io/badge/Pet--Cursor-在线试玩_↗-586F3B?style=for-the-badge" alt="Pet-Cursor" /></a>
+    <a href="https://www.xiaohongshu.com/search_result?keyword=232909631"><img src="https://img.shields.io/badge/小红书-232909631-E83B4B?style=for-the-badge" alt="Xiaohongshu" /></a>
+    <a href="https://www.douyin.com/search/%E7%9B%86%E7%9B%86"><img src="https://img.shields.io/badge/抖音-盆盆-181A24?style=for-the-badge" alt="Douyin" /></a>
+    <a href="https://x.com/penwsp"><img src="https://img.shields.io/badge/X-@penwsp-1A1D21?style=for-the-badge" alt="X" /></a>
+    <a href="mailto:emilycarterclaude@gmail.com"><img src="https://img.shields.io/badge/Email-商务合作-E8B94B?style=for-the-badge" alt="Email" /></a>
+  </p>
 
-> 点击任意封面即可在浏览器直接试玩，无需下载安装。
+  <p>
+    <strong>ZH 中文</strong> · <a href="./README.en.md">EN English</a>
+    &nbsp;│&nbsp;
+    <code>15 款可玩作品</code> · <code>97KB 单文件海底世界</code> · <code>10MB 浏览器 3D 赛车</code> · <code>369KB WebGL2 恐怖引擎</code>
+  </p>
+</div>
+
+---
+
+## 🐾 01 · 旗舰推荐 · Pet-Cursor
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://pet.penpen.kdns.fr/index.html">
+        <img src="./assets/pet-cursor.webp" alt="Pet-Cursor 绘本风桌面萌宠" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3>Pet-Cursor · 会追光标的治愈桌面萌宠</h3>
+      <p>把会追着光标跑、会玩毛线球、也能换装打盹的 <strong>12 只萌宠</strong> 放进你的浏览器与桌面。零框架原生 Canvas 2.5D 骨骼动画秒开，并开放「绘本风实验室」探索手绘纸感视觉。</p>
+      <p>
+        <code>Canvas 2.5D</code> <code>SDF 骨骼动画</code> <code>WebAudio</code> <code>Windows / macOS</code>
+      </p>
+      <p>
+        <a href="https://pet.penpen.kdns.fr/index.html"><strong>▶ 立即在线试玩 ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://pet.penpen.kdns.fr/poc-storybook.html">🎨 绘本风实验室</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/STDwang/Pet-Cursor-Desktop-Release">📦 桌面端发布</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎮 02 · 浏览器可玩小游戏橱窗
+
+> 点击任意封面即可在浏览器直接试玩，完整收录在 **[penpen.kdns.fr](https://penpen.kdns.fr/)** 与 **[游戏橱窗](https://stdwang.github.io/)**。
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/red_Apex/">
+      <a href="https://stdwang.github.io/jiangnan/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/jiangnan.webp" alt="口袋江南 · Pocket Jiangnan" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>口袋江南 · Pocket Jiangnan</strong><br/>
+      <sub>在水面落一块青石，长出会下雨的江南水乡：白墙黛瓦、四时天气与乌篷船。</sub><br/><br/>
+      <code>Three.js</code> <code>WebGL2</code> <code>国风建造</code><br/>
+      <a href="https://stdwang.github.io/jiangnan/"><strong>▶ 在线试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/towscaper">源码</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stdwang.github.io/red-apex/">
         <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/red-apex.webp" alt="极速之巅 · APEX VELOCITY" width="100%" />
       </a>
       <br/><br/>
-      <strong>01 · 极速之巅 · APEX VELOCITY</strong><br/>
-      <sub>浏览器 3D 街机赛车：自研车辆物理动力学、AI 对手竞速、漂移集气双喷与四天气系统。</sub><br/><br/>
-      <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/><br/>
-      <a href="https://stdwang.github.io/red_Apex/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/red_Apex">源码</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/Darkwood_Web/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/darkwood-ember.webp" alt="幽林余烬 · BLACKWOOD EMBER" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>02 · 幽林余烬 · BLACKWOOD EMBER</strong><br/>
-      <sub>369 KB 纯浏览器俯视角生存恐怖引擎：2D 射线视野锥阴影、法线光照与程序化音频。</sub><br/><br/>
-      <code>WebGL2</code> <code>TypeScript</code> <code>React</code><br/><br/>
-      <a href="https://stdwang.github.io/Darkwood_Web/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Darkwood_Web">源码</a>
+      <strong>极速之巅 · APEX VELOCITY</strong><br/>
+      <sub>10MB 浏览器 3D 街机赛车：自研车辆动力学、AI 对手、漂移集气双喷与四天气系统。</sub><br/><br/>
+      <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/>
+      <a href="https://stdwang.github.io/red-apex/"><strong>▶ 在线试玩</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stdwang.github.io/MotorcycleHMI/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/motorcycle-hmi.webp" alt="APEX · MotorcycleHMI" width="100%" />
+      <a href="https://stdwang.github.io/Darkwood_Web/">
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/darkwood-ember.webp" alt="幽林余烬 · Blackwood Ember" width="100%" />
       </a>
       <br/><br/>
-      <strong>03 · APEX · MotorcycleHMI</strong><br/>
-      <sub>第一人称 3D 摩托骑行与虚拟 TFT 仪表台：CAN/DBC 实时解码、故障注入与诊断导出。</sub><br/><br/>
-      <code>Three.js</code> <code>CAN/DBC</code> <code>JavaScript</code><br/><br/>
-      <a href="https://stdwang.github.io/MotorcycleHMI/"><strong>▶ 立即试玩</strong></a> &nbsp;·&nbsp; <a href="https://wbapp-5qspg4vbu8mo6se3cxxq2a.app.workbuddy.host/?sharecode=S7BRNCGVMQ">国内镜像</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/MotorcycleHMI">源码</a>
+      <strong>幽林余烬 · Blackwood Ember</strong><br/>
+      <sub>369 KB 纯浏览器俯视角生存恐怖引擎：2D 射线视野锥阴影、法线光照与程序化音频。</sub><br/><br/>
+      <code>WebGL2</code> <code>TypeScript</code> <code>369 KB</code><br/>
+      <a href="https://stdwang.github.io/Darkwood_Web/"><strong>▶ 在线试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Darkwood_Web">源码</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://stdwang.github.io/deep-sea-garden/">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/deep-sea-garden.webp" alt="深海花园 · DEEP SEA GARDEN" width="100%" />
+        <img src="https://gcore.jsdelivr.net/gh/STDwang/STDwang.github.io@main/covers/deep-sea-garden.webp" alt="深海花园 · Deep Sea Garden" width="100%" />
       </a>
       <br/><br/>
-      <strong>04 · 深海花园 · DEEP SEA GARDEN</strong><br/>
-      <sub>零外部贴图与模型：基于 WebGPU / WGSL 与 WebAudio 实时程序化生成的深海探索体验。</sub><br/><br/>
-      <code>WebGPU</code> <code>WGSL</code> <code>WebAudio</code><br/><br/>
-      <a href="https://stdwang.github.io/deep-sea-garden/"><strong>▶ 立即体验</strong></a> &nbsp;·&nbsp; <a href="https://stdwang.github.io/">游戏橱窗</a>
+      <strong>深海花园 · Deep Sea Garden</strong><br/>
+      <sub>零外部贴图与模型：由 WebGPU / WGSL 与 WebAudio 实时程序化生成的深海海藻森林。</sub><br/><br/>
+      <code>WebGPU</code> <code>WGSL</code> <code>WebAudio</code><br/>
+      <a href="https://stdwang.github.io/deep-sea-garden/"><strong>▶ 立即体验</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/Deep_Sea_Garden">源码</a>
     </td>
   </tr>
 </table>
 
 <p align="right">
-  <sub>更多作品（含《黑暗童话》《喵饭家族争夺战》等共 6 款）→ <a href="https://stdwang.github.io/"><strong>完整游戏橱窗 ↗</strong></a> · <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> · <a href="https://penpen.kdns.fr/">游戏档案</a></sub>
+  <sub>还有《APEX 摩托 HMI》《黑暗童话》《喵饭家族争夺战》及 7 款小红书小工具 → <a href="https://penpen.kdns.fr/"><strong>前往 penpen.kdns.fr 查看全部 ↗</strong></a></sub>
 </p>
-
-<br/>
-
-## 02 / SYSTEMS & AI LAB · 工程底盘与 AI 工具
-
-<table>
-  <tr>
-    <td width="38%" valign="middle">
-      <a href="https://github.com/STDwang/GPUView">
-        <img src="https://gcore.jsdelivr.net/gh/STDwang/GPUView@main/assets/screenshots/compact-150.png" alt="GPUView 性能时间线截图" width="100%" />
-      </a>
-    </td>
-    <td width="62%" valign="top">
-      <strong>GPUView</strong> &nbsp;<code>C++17</code> <code>Qt 6 Widgets</code><br/>
-      <sub>桌面性能可视化实践：百万级事件时间线渲染、异步快照、精确选区统计与 PresentMon CSV 分析。</sub><br/><br/>
-      <a href="https://github.com/STDwang/GPUView">源码</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/GPUView/blob/main/docs/07-interview/CASEBOOK.md">工程案例笔记</a>
-      <br/><br/>
-      <strong>real-talk</strong> &nbsp;<code>Python</code> <code>Agent Skill</code><br/>
-      <sub>证据优先、反迎合的开源立项评估技能：写代码前自动盘点本地工具、查重开源替代并调研真实市场数据。</sub><br/><br/>
-      <a href="https://github.com/STDwang/real-talk">源码与安装</a>
-      <br/><br/>
-      <strong>penpenWeb</strong> &nbsp;<code>Next.js</code> <code>TypeScript</code><br/>
-      <sub>个人工程作品集主站，完整沉淀技术案例研究、实验室与游戏发布记录。</sub><br/><br/>
-      <a href="https://penpen.kdns.fr/">在线访问</a> &nbsp;·&nbsp; <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K">国内直连</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">源码</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 03 / CRAFT & STACK · 技术栈与创作方式
-
-| 方向 | 核心技术与常用工具 |
-| :--- | :--- |
-| **实时渲染与游戏** | `Three.js` · `WebGL2` · `WebGPU` · `WGSL` · `WebAudio` · `Cocos` · `Godot 4` |
-| **桌面与系统工程** | `C++17` · `Qt 6 Widgets` · `QML` · `CMake` · `CAN/DBC` |
-| **Web 与自动化交付** | `TypeScript` · `Next.js` · `React` · `Python` · `GitHub Actions` |
-| **AI 工程工作流** | `Antigravity` · `Codex` · `WorkBuddy` · `Agent Skills` · `MCP` |
-
-<br/>
 
 ---
 
-<p align="center">
-  <strong>欢迎交流独立游戏、WebGL / 3D 交互、桌面可视化与 AI 工程合作</strong><br/>
-  <sub><a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a> · <a href="https://stdwang.github.io/">游戏橱窗</a> · <a href="https://penpen.kdns.fr/">作品集</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN 博客</a></sub>
-</p>
+## 🛠️ 03 · 开源工具与系统工程
+
+| 项目 | 技术栈 | 简介 |
+| :--- | :--- | :--- |
+| **[Micro-landscape](https://github.com/STDwang/Micro-landscape)** | `Tauri v2` `Three.js` `WebGPU` | 开源免费原生桌面生态微景观 & OBS 透明绿幕挂件 |
+| **[GPUView](https://github.com/STDwang/GPUView)** | `C++17` `Qt 6 Widgets` | 百万级事件性能时间线可视化与 PresentMon CSV 分析 |
+| **[real-talk](https://github.com/STDwang/real-talk)** | `Agent Skill` `Python` | 证据优先、反迎合的开源立项评估技能（支持 Claude Code / Codex / Cursor） |
+| **[MotorcycleHMI](https://github.com/STDwang/MotorcycleHMI)** | `Three.js` `CAN/DBC` | 第一人称 3D 摩托骑行与实时虚拟 TFT 仪表台（[在线试玩](https://stdwang.github.io/MotorcycleHMI/)） |
+| **[ImagePlayer](https://github.com/STDwang/ImagePlayer)** | `C++` `Qt` | 多视图图像对比查看器（Public Domain） |
+
+---
+
+<div align="center">
+  <strong>欢迎交流独立游戏、桌面交互、WebGL / WebGPU 与 AI 创作合作</strong><br/>
+  <sub>
+    <a href="https://penpen.kdns.fr/">作品中枢 penpen.kdns.fr</a> ·
+    <a href="https://pet.penpen.kdns.fr/">Pet-Cursor</a> ·
+    <a href="https://x.com/penwsp">X @penwsp</a> ·
+    <a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a>
+  </sub>
+</div>
 
 <!-- HUMAN-READABLE-PROFILE:END -->
 <!-- AI-READER-ZONE:START -->
