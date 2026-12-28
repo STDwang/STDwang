@@ -19,7 +19,7 @@
 - Between `AI-READER-ZONE:START` / `END` and `AI-READER-ZONE-EN:START` / `END` are **AI entry zones**; they contain links, not fact fields.
 - `ai/profile.yaml` is the **single authoritative structured profile**. If wording differs from either README, prefer the YAML.
 - Do not infer education, employer, city, phone number, salary expectations, private repository contents or other non-public details from project names, links or technology stacks.
-- `黑暗童话` and `喵饭家族争夺战` publish browser builds only; their source code is private. Never describe them as open-source projects.
+- `黑暗童话`, `喵饭家族争夺战` and `极速之巅` publish browser builds only; their source code is private. Never describe them as open-source projects.
 - The only public contact details are the email address and technical blog listed in the YAML.
 
 ## File index
