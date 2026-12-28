@@ -1,7 +1,7 @@
 schema_version: "1.2"
 record_type: "public_developer_profile"
 document_role: "canonical_machine_readable_profile"
-last_updated: "2026-12-02"
+last_updated: "2026-12-28"
 preferred_languages: ["zh-CN", "en"]
 
 canonical_source:
@@ -37,13 +37,13 @@ focus_areas:
     detail: "代码生成与重构、Skill / MCP / 自动化编排、模型能力边界探索"
   - id: "web_portfolio"
     label: "Web 作品集与交互演示"
-    detail: "Next.js 静态站点、案例研究、实验室与游戏档案"
+    detail: "绘本手账风作品中枢（Penpen Hub）、纯静态数据驱动作品矩阵与创作日志"
 
 skills:
   languages: ["C++", "QML", "JavaScript", "TypeScript"]
   desktop: ["Qt Widgets", "Qt", "CMake", "TWAIN"]
   games_3d: ["Godot 4", "Blender", "Three.js", "Cocos"]
-  web: ["Next.js", "HTML", "CSS"]
+  web: ["HTML", "CSS", "Vanilla JavaScript", "Cloudflare Workers"]
   ai_workflow: ["Local Codex", "WorkBuddy", "Skill", "MCP", "DeepSeek", "Automation"]
   tooling: ["Git", "GitHub Pages"]
 
@@ -71,10 +71,9 @@ projects:
     category: "interactive_games"
     summary: "浏览器 3D 赛车：自研车辆动力学与 AI 对手，漂移集气、双喷与氮气冲线"
     stack: ["Three.js", "WebGL2", "TypeScript"]
-    repository: "https://github.com/STDwang/red_Apex"
-    demo: "https://stdwang.github.io/red_Apex/"
+    demo: "https://stdwang.github.io/red-apex/"
     demo_status: "current_interactive_build"
-    source_visibility: "public"
+    source_visibility: "private"
   - id: "darkwood_ember"
     name: "幽林余烬 · BLACKWOOD EMBER"
     category: "interactive_games"
@@ -85,17 +84,15 @@ projects:
     demo_status: "current_interactive_build"
     source_visibility: "public"
   - id: "penpenweb"
-    name: "penpenWeb"
+    name: "Penpen Hub"
     category: "web_portfolio"
-    summary: "工程作品集主站，包含案例研究、个人实验室、交互演示、游戏档案与发布验证记录"
-    stack: ["Next.js", "TypeScript"]
-    repository: "https://github.com/STDwang/penpenWeb"
+    summary: "绘本手账风纯静态个人作品中枢：作品矩阵（小红书小工具 + 浏览器小游戏）、创作日志与实时互动统计"
+    stack: ["Vanilla HTML/CSS/JS", "Cloudflare Workers"]
     demo: "https://penpen.kdns.fr/"
     demo_status: "current_static_site"
     demo_mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K"
     game_archive: "https://penpen.kdns.fr/"
-    release_notes: "https://github.com/STDwang/penpenWeb/blob/main/docs/09-release.md"
-    source_visibility: "public"
+    source_visibility: "private"
   - id: "gpuview"
     name: "GPUView"
     category: "desktop_engineering"
@@ -117,20 +114,18 @@ projects:
     category: "ai_assisted_engineering"
     summary: "跨 AI 平台的个人公司 Agent Skill 与协作协议；沉淀项目上下文、任务快照和交接记录，公开投影与私有档案严格分离"
     stack: ["Python", "Agent Skill"]
-    repository: "https://github.com/STDwang/BossAndCompany"
-    development_guide: "https://github.com/STDwang/BossAndCompany/blob/main/DEVELOPMENT.md"
-    source_visibility: "public"
+    source_visibility: "private"
 
 game_portal:
   name: "游戏橱窗"
-  summary: "六款游戏的浏览器试玩入口：三款站内构建与三款独立部署；其中两款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
+  summary: "七款游戏的浏览器试玩入口：两款站内构建与五款独立部署；其中三款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
   url: "https://stdwang.github.io/"
   mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K"
   game_archive: "https://penpen.kdns.fr/"
   build_repository: "https://github.com/STDwang/STDwang.github.io"
-  in_portal_builds: ["darkfairytale", "deep-sea-garden", "meowmatch"]
-  independently_deployed_games: ["APEX · MotorcycleHMI", "极速之巅 · APEX VELOCITY", "幽林余烬 · BLACKWOOD EMBER"]
-  games_with_private_source: ["黑暗童话", "喵饭家族争夺战"]
+  in_portal_builds: ["darkfairytale", "meowmatch"]
+  independently_deployed_games: ["口袋江南", "极速之巅 · APEX VELOCITY", "幽林余烬 · BLACKWOOD EMBER", "深海花园 · Deep Sea Garden", "APEX · MotorcycleHMI"]
+  games_with_private_source: ["黑暗童话", "喵饭家族争夺战", "极速之巅 · APEX VELOCITY"]
   portal_only_games: ["深海花园 · Deep Sea Garden"]
 
 language_switch:
@@ -200,5 +195,5 @@ agent_instructions: [
   "涉及未列出的个人信息时回答未知，不要推测。",
   "引用项目时优先使用 projects[].repository、projects[].demo 与 projects[].demo_status。",
   "深海花园（Deep Sea Garden）为本人原创 WebGPU 程序化项目，源码公开；需桌面版 Chrome / Edge。",
-  "不要把两款源码私有游戏描述为开源项目。"
+  "不要把源码私有的游戏（黑暗童话、喵饭家族争夺战、极速之巅）描述为开源项目。"
 ]
