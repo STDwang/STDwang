@@ -82,7 +82,7 @@
       <strong>极速之巅 · APEX VELOCITY</strong><br/>
       <sub>10MB 浏览器 3D 街机赛车：自研车辆动力学、AI 对手、漂移集气双喷与四天气系统。</sub><br/><br/>
       <code>Three.js</code> <code>WebGL2</code> <code>TypeScript</code><br/>
-      <a href="https://stdwang.github.io/red-apex/"><strong>▶ 在线试玩</strong></a>
+      <a href="https://stdwang.github.io/red-apex/"><strong>▶ 在线试玩</strong></a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/red_Apex">源码</a>
     </td>
   </tr>
   <tr>
