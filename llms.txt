@@ -13,7 +13,7 @@
 
 - [Chinese human profile (default)](https://github.com/STDwang/STDwang/blob/main/README.md): narrative and visual context only; not a structured fact source.
 - [English human profile](https://github.com/STDwang/STDwang/blob/main/README.en.md): narrative and visual context only; not a structured fact source.
-- [Public portfolio](https://stdwang.github.io/penpenWeb/): portfolio site.
+- [Public portfolio](https://penpen.kdns.fr/): portfolio site.
 - [Playable game portal](https://stdwang.github.io/): browser-playable game builds.
 
 ## Live demos
@@ -22,7 +22,7 @@
 - [APEX VELOCITY](https://stdwang.github.io/red_Apex/): browser 3D racer with custom vehicle dynamics, AI opponents and weather modes.
 - [BLACKWOOD EMBER](https://stdwang.github.io/Darkwood_Web/): 369 KB browser WebGL2 top-down survival horror engine.
 - [Game portal](https://stdwang.github.io/): six-game portal with three in-portal builds (including Deep Sea Garden) and three independently deployed titles.
-- [Game archive](https://stdwang.github.io/penpenWeb/games/): technical routes and playable entry points.
+- [Game archive](https://penpen.kdns.fr/): technical routes and playable entry points.
 - [GPUView preview](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png): actual application screenshot; no online demo is claimed.
 
 ## Rules

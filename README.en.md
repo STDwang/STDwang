@@ -2,21 +2,21 @@
 <!-- HUMAN-READABLE-PROFILE-EN:START -->
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark-en.svg?v=20261202">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light-en.svg?v=20261202">
-  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark-en.svg?v=20261202">
-  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261202">
-  <img alt="penpen · Shuaipeng Wang GitHub Profile Header: Indie Builder, Browser 3D Games, Real-Time Graphics & AI Workflows" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261202" width="100%">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark-en.svg?v=20261228">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light-en.svg?v=20261228">
+  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark-en.svg?v=20261228">
+  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261228">
+  <img alt="penpen · GitHub Profile Header: Indie Builder, Browser 3D Games, Real-Time Graphics & AI Workflows" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light-en.svg?v=20261228" width="100%">
 </picture>
 
 <p align="center">
   <a href="./README.md">ZH 中文</a> · <strong>EN English</strong>
   &nbsp;&nbsp;│&nbsp;&nbsp;
   <a href="https://stdwang.github.io/"><strong>Game Portal</strong></a> ·
-  <a href="https://stdwang.github.io/penpenWeb/">Portfolio</a> ·
+  <a href="https://penpen.kdns.fr/">Portfolio</a> ·
   <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">China Mirror</a> ·
   <a href="https://blog.csdn.net/qq_47898198">Blog</a> ·
-  <a href="mailto:1946262980@qq.com">Email</a>
+  <a href="mailto:emilycarterclaude@gmail.com">Email</a>
 </p>
 
 <br/>
@@ -73,7 +73,7 @@
 </table>
 
 <p align="right">
-  <sub>More playable titles (6 games total, incl. Dark Fairy Tale & Meow Rice Family Feud) → <a href="https://stdwang.github.io/"><strong>Full Game Portal ↗</strong></a> · <a href="https://stdwang.github.io/penpenWeb/games/">Archive</a></sub>
+  <sub>More playable titles (6 games total, incl. Dark Fairy Tale & Meow Rice Family Feud) → <a href="https://stdwang.github.io/"><strong>Full Game Portal ↗</strong></a> · <a href="https://penpen.kdns.fr/">Archive</a></sub>
 </p>
 
 <br/>
@@ -98,7 +98,7 @@
       <br/><br/>
       <strong>penpenWeb</strong> &nbsp;<code>Next.js</code> <code>TypeScript</code><br/>
       <sub>Personal engineering portfolio documenting technical case studies, lab experiments, and game releases.</sub><br/><br/>
-      <a href="https://stdwang.github.io/penpenWeb/">Live Site</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">Source</a>
+      <a href="https://penpen.kdns.fr/">Live Site</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">Source</a>
     </td>
   </tr>
 </table>
@@ -120,7 +120,7 @@
 
 <p align="center">
   <strong>Open to indie game collabs, WebGL / 3D interactive projects & AI workflow engineering</strong><br/>
-  <sub><a href="mailto:1946262980@qq.com">1946262980@qq.com</a> · <a href="https://stdwang.github.io/">Game Portal</a> · <a href="https://stdwang.github.io/penpenWeb/">Portfolio</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN Blog</a></sub>
+  <sub><a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a> · <a href="https://stdwang.github.io/">Game Portal</a> · <a href="https://penpen.kdns.fr/">Portfolio</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN Blog</a></sub>
 </p>
 
 <!-- HUMAN-READABLE-PROFILE-EN:END -->

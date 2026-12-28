@@ -2,21 +2,21 @@
 <!-- HUMAN-READABLE-PROFILE:START -->
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark.svg?v=20261202">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light.svg?v=20261202">
-  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark.svg?v=20261202">
-  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261202">
-  <img alt="penpen · 王帅鹏的 GitHub 主页头图：独立开发者、浏览器 3D 游戏、实时交互与 AI 工作流" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261202" width="100%">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-dark.svg?v=20261228">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-mobile-light.svg?v=20261228">
+  <source media="(prefers-color-scheme: dark)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-dark.svg?v=20261228">
+  <source media="(prefers-color-scheme: light)" srcset="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261228">
+  <img alt="penpen · 盆盆 (AI版) GitHub 主页头图：独立开发者、浏览器 3D 游戏、实时交互与 AI 工作流" src="https://gcore.jsdelivr.net/gh/STDwang/STDwang@main/assets/hero-light.svg?v=20261228" width="100%">
 </picture>
 
 <p align="center">
   <strong>ZH 中文</strong> · <a href="./README.en.md">EN English</a>
   &nbsp;&nbsp;│&nbsp;&nbsp;
   <a href="https://stdwang.github.io/"><strong>游戏橱窗</strong></a> ·
-  <a href="https://stdwang.github.io/penpenWeb/">作品集主站</a> ·
+  <a href="https://penpen.kdns.fr/">作品集主站</a> ·
   <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> ·
   <a href="https://blog.csdn.net/qq_47898198">CSDN</a> ·
-  <a href="mailto:1946262980@qq.com">Email</a>
+  <a href="mailto:emilycarterclaude@gmail.com">Email</a>
 </p>
 
 <br/>
@@ -73,7 +73,7 @@
 </table>
 
 <p align="right">
-  <sub>更多作品（含《黑暗童话》《喵饭家族争夺战》等共 6 款）→ <a href="https://stdwang.github.io/"><strong>完整游戏橱窗 ↗</strong></a> · <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> · <a href="https://stdwang.github.io/penpenWeb/games/">游戏档案</a></sub>
+  <sub>更多作品（含《黑暗童话》《喵饭家族争夺战》等共 6 款）→ <a href="https://stdwang.github.io/"><strong>完整游戏橱窗 ↗</strong></a> · <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K">国内直连</a> · <a href="https://penpen.kdns.fr/">游戏档案</a></sub>
 </p>
 
 <br/>
@@ -98,7 +98,7 @@
       <br/><br/>
       <strong>penpenWeb</strong> &nbsp;<code>Next.js</code> <code>TypeScript</code><br/>
       <sub>个人工程作品集主站，完整沉淀技术案例研究、实验室与游戏发布记录。</sub><br/><br/>
-      <a href="https://stdwang.github.io/penpenWeb/">在线访问</a> &nbsp;·&nbsp; <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K">国内直连</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">源码</a>
+      <a href="https://penpen.kdns.fr/">在线访问</a> &nbsp;·&nbsp; <a href="https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K">国内直连</a> &nbsp;·&nbsp; <a href="https://github.com/STDwang/penpenWeb">源码</a>
     </td>
   </tr>
 </table>
@@ -120,7 +120,7 @@
 
 <p align="center">
   <strong>欢迎交流独立游戏、WebGL / 3D 交互、桌面可视化与 AI 工程合作</strong><br/>
-  <sub><a href="mailto:1946262980@qq.com">1946262980@qq.com</a> · <a href="https://stdwang.github.io/">游戏橱窗</a> · <a href="https://stdwang.github.io/penpenWeb/">作品集</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN 博客</a></sub>
+  <sub><a href="mailto:emilycarterclaude@gmail.com">emilycarterclaude@gmail.com</a> · <a href="https://stdwang.github.io/">游戏橱窗</a> · <a href="https://penpen.kdns.fr/">作品集</a> · <a href="https://blog.csdn.net/qq_47898198">CSDN 博客</a></sub>
 </p>
 
 <!-- HUMAN-READABLE-PROFILE:END -->

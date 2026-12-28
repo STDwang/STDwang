@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" role="img" aria-labelledby="title">
-  <title id="title">penpen · Shuaipeng Wang GitHub Profile Header</title>
+  <title id="title">penpen · GitHub Profile Header</title>
   <defs>
     <pattern id="dots-m-light-en" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#181411" fill-opacity="0.045"/>
@@ -26,7 +26,7 @@
 
   <!-- 标题与标语 -->
   <text class="mono" x="48" y="124" font-size="64" font-weight="800" letter-spacing="-2.5" fill="#181411">PEN<tspan fill="#D74716">PEN</tspan></text>
-  <text class="sans" x="284" y="120" font-size="16" font-weight="600" fill="#62564D">Shuaipeng Wang · @STDwang</text>
+  <text class="sans" x="284" y="120" font-size="16" font-weight="600" fill="#62564D">penpen · @STDwang</text>
   <text class="sans" x="48" y="168" font-size="15" font-weight="600" fill="#181411">Indie Builder · Browser 3D Games · Real-Time Graphics &amp; AI Workflows</text>
   <text class="sans" x="48" y="202" font-size="12" fill="#62564D">Backed by C++ / Qt engineering, turning real-time rendering and AI workflows into instant-play worlds.</text>
 

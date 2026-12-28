@@ -16,15 +16,13 @@ canonical_source:
 
 identity:
   display_name: "penpen"
-  real_name: "王帅鹏"
   github_username: "STDwang"
-  public_email: "1946262980@qq.com"
+  public_email: "emilycarterclaude@gmail.com"
   technical_blog: "https://blog.csdn.net/qq_47898198"
-  portfolio: "https://stdwang.github.io/penpenWeb/"
+  portfolio: "https://penpen.kdns.fr/"
 
 summary: "独立开发者与图形交互工程师：以 C++ / Qt 桌面工程为底座，专注浏览器 3D 游戏（WebGL2 / Three.js / WebGPU）与可落地的 AI Agent 工程工作流。"
 localized_en:
-  real_name_romanized: "Shuaipeng Wang"
   summary: "Indie builder and graphics engineer: backed by C++ / Qt desktop systems, focused on instant-play browser 3D games (WebGL2 / Three.js / WebGPU) and practical AI agent engineering workflows."
 
 focus_areas:
@@ -92,10 +90,10 @@ projects:
     summary: "工程作品集主站，包含案例研究、个人实验室、交互演示、游戏档案与发布验证记录"
     stack: ["Next.js", "TypeScript"]
     repository: "https://github.com/STDwang/penpenWeb"
-    demo: "https://stdwang.github.io/penpenWeb/"
+    demo: "https://penpen.kdns.fr/"
     demo_status: "current_static_site"
     demo_mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/portfolio/?sharecode=QLTHCY272K"
-    game_archive: "https://stdwang.github.io/penpenWeb/games/"
+    game_archive: "https://penpen.kdns.fr/"
     release_notes: "https://github.com/STDwang/penpenWeb/blob/main/docs/09-release.md"
     source_visibility: "public"
   - id: "gpuview"
@@ -128,7 +126,7 @@ game_portal:
   summary: "六款游戏的浏览器试玩入口：三款站内构建与三款独立部署；其中两款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
   url: "https://stdwang.github.io/"
   mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K"
-  game_archive: "https://stdwang.github.io/penpenWeb/games/"
+  game_archive: "https://penpen.kdns.fr/"
   build_repository: "https://github.com/STDwang/STDwang.github.io"
   in_portal_builds: ["darkfairytale", "deep-sea-garden", "meowmatch"]
   independently_deployed_games: ["APEX · MotorcycleHMI", "极速之巅 · APEX VELOCITY", "幽林余烬 · BLACKWOOD EMBER"]
@@ -192,7 +190,7 @@ privacy_and_safety:
 
 collaboration:
   welcome: ["issues", "pull_requests", "open_source_collaboration"]
-  public_contact: "1946262980@qq.com"
+  public_contact: "emilycarterclaude@gmail.com"
   response_language: ["zh-CN", "en"]
 
 agent_instructions: [

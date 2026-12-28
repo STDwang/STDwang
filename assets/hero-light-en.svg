@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title">
-  <title id="title">penpen · Shuaipeng Wang GitHub Profile Header</title>
+  <title id="title">penpen · GitHub Profile Header</title>
   <defs>
     <pattern id="dots-light-en" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#181411" fill-opacity="0.045"/>
@@ -37,7 +37,7 @@
 
   <!-- 主标题区 -->
   <text class="mono" x="60" y="156" font-size="78" font-weight="800" letter-spacing="-3" fill="#181411">PEN<tspan fill="#D74716">PEN</tspan></text>
-  <text class="sans" x="342" y="151" font-size="18" font-weight="600" letter-spacing="0.8" fill="#62564D">Shuaipeng Wang · @STDwang</text>
+  <text class="sans" x="342" y="151" font-size="18" font-weight="600" letter-spacing="0.8" fill="#62564D">penpen · @STDwang</text>
 
   <!-- 定位与副标语 -->
   <text class="sans" x="62" y="206" font-size="19.5" font-weight="600" fill="#181411">Indie Builder · Browser 3D Games · Real-Time Graphics &amp; AI Workflows</text>

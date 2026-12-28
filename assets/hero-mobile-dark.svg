@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" role="img" aria-labelledby="title">
-  <title id="title">penpen · 王帅鹏的 GitHub 主页头图</title>
+  <title id="title">penpen · 盆盆 (AI版) GitHub 主页头图</title>
   <defs>
     <pattern id="dots-m-dark-zh" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#F4EFE6" fill-opacity="0.045"/>
@@ -26,7 +26,7 @@
 
   <!-- 标题与标语 -->
   <text class="mono" x="48" y="124" font-size="64" font-weight="800" letter-spacing="-2.5" fill="#F4EFE6">PEN<tspan fill="#EB5A28">PEN</tspan></text>
-  <text class="sans" x="284" y="120" font-size="16" font-weight="600" fill="#A69C92">王帅鹏 · @STDwang</text>
+  <text class="sans" x="284" y="120" font-size="16" font-weight="600" fill="#A69C92">盆盆 (AI版) · @STDwang</text>
   <text class="sans" x="48" y="168" font-size="17.5" font-weight="600" fill="#F4EFE6">独立开发者 · 浏览器 3D 游戏 · 实时交互与 AI 工作流</text>
   <text class="sans" x="48" y="202" font-size="13.5" fill="#A69C92">以 C++ / Qt 工程化为底盘，把实时渲染与 AI 编排做成点开就能玩的作品。</text>
 
