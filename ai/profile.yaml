@@ -73,7 +73,8 @@ projects:
     stack: ["Three.js", "WebGL2", "TypeScript"]
     demo: "https://stdwang.github.io/red-apex/"
     demo_status: "current_interactive_build"
-    source_visibility: "private"
+    repository: "https://github.com/STDwang/red_Apex"
+    source_visibility: "public"
   - id: "darkwood_ember"
     name: "幽林余烬 · BLACKWOOD EMBER"
     category: "interactive_games"
@@ -118,14 +119,14 @@ projects:
 
 game_portal:
   name: "游戏橱窗"
-  summary: "七款游戏的浏览器试玩入口：两款站内构建与五款独立部署；其中三款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
+  summary: "七款游戏的浏览器试玩入口：两款站内构建与五款独立部署；其中两款游戏仅发布构建产物，源码私有。深海花园只在此处展示，不列为独立项目"
   url: "https://stdwang.github.io/"
   mirror_cn: "https://wbapp-zx0xlufukmfj9igvb30etd.app.workbuddy.host/?sharecode=QLTHCY272K"
   game_archive: "https://penpen.kdns.fr/"
   build_repository: "https://github.com/STDwang/STDwang.github.io"
   in_portal_builds: ["darkfairytale", "meowmatch"]
   independently_deployed_games: ["口袋江南", "极速之巅 · APEX VELOCITY", "幽林余烬 · BLACKWOOD EMBER", "深海花园 · Deep Sea Garden", "APEX · MotorcycleHMI"]
-  games_with_private_source: ["黑暗童话", "喵饭家族争夺战", "极速之巅 · APEX VELOCITY"]
+  games_with_private_source: ["黑暗童话", "喵饭家族争夺战"]
   portal_only_games: ["深海花园 · Deep Sea Garden"]
 
 language_switch:
@@ -195,5 +196,5 @@ agent_instructions: [
   "涉及未列出的个人信息时回答未知，不要推测。",
   "引用项目时优先使用 projects[].repository、projects[].demo 与 projects[].demo_status。",
   "深海花园（Deep Sea Garden）为本人原创 WebGPU 程序化项目，源码公开；需桌面版 Chrome / Edge。",
-  "不要把源码私有的游戏（黑暗童话、喵饭家族争夺战、极速之巅）描述为开源项目。"
+  "不要把源码私有的游戏（黑暗童话、喵饭家族争夺战）描述为开源项目。"
 ]
