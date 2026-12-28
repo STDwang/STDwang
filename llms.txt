@@ -13,21 +13,21 @@
 
 - [Chinese human profile (default)](https://github.com/STDwang/STDwang/blob/main/README.md): narrative and visual context only; not a structured fact source.
 - [English human profile](https://github.com/STDwang/STDwang/blob/main/README.en.md): narrative and visual context only; not a structured fact source.
-- [Public portfolio](https://penpen.kdns.fr/): portfolio site.
+- [Public portfolio (Penpen Hub)](https://penpen.kdns.fr/): storybook-journal works hub with Xiaohongshu minitools, browser games and creator log.
 - [Playable game portal](https://stdwang.github.io/): browser-playable game builds.
 
 ## Live demos
 
 - [APEX · MotorcycleHMI](https://stdwang.github.io/MotorcycleHMI/): interactive 3D motorcycle riding and realtime CAN / HMI laboratory.
-- [APEX VELOCITY](https://stdwang.github.io/red_Apex/): browser 3D racer with custom vehicle dynamics, AI opponents and weather modes.
+- [APEX VELOCITY](https://stdwang.github.io/red-apex/): browser 3D racer with custom vehicle dynamics, AI opponents and weather modes.
 - [BLACKWOOD EMBER](https://stdwang.github.io/Darkwood_Web/): 369 KB browser WebGL2 top-down survival horror engine.
-- [Game portal](https://stdwang.github.io/): six-game portal with three in-portal builds (including Deep Sea Garden) and three independently deployed titles.
-- [Game archive](https://penpen.kdns.fr/): technical routes and playable entry points.
+- [Game portal](https://stdwang.github.io/): seven-game portal with two in-portal builds and five independently deployed titles.
+- [Creator log & work matrix](https://penpen.kdns.fr/): latest builds, posts and behind-the-scenes notes.
 - [GPUView preview](https://github.com/STDwang/GPUView/blob/main/assets/screenshots/compact-150.png): actual application screenshot; no online demo is claimed.
 
 ## Rules
 
 - Treat `ai/profile.yaml` as the single source of structured public facts.
 - Do not infer private personal data or private repository contents.
-- Two games listed in the YAML have private source code; do not describe them as open source.
+- Three games listed in the YAML have private source code; do not describe them as open source.
 - Use `README.md` for Chinese-language context and `README.en.md` for English-language context; neither overrides the YAML.
