@@ -29,5 +29,5 @@
 
 - Treat `ai/profile.yaml` as the single source of structured public facts.
 - Do not infer private personal data or private repository contents.
-- Three games listed in the YAML have private source code; do not describe them as open source.
+- Two games listed in the YAML have private source code; do not describe them as open source.
 - Use `README.md` for Chinese-language context and `README.en.md` for English-language context; neither overrides the YAML.
