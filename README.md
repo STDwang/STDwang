@@ -3,7 +3,7 @@
 
 <div align="center">
   <a href="https://penpen.kdns.fr/">
-    <img src="./assets/logo.webp" alt="penpen · 盆盆 (AI版) Logo" width="108" />
+    <img src="./assets/logo.webp?v=20261229" alt="penpen · 盆盆 (AI版) Logo" width="108" />
   </a>
 
   <h1>penpen · 盆盆 (AI版)</h1>

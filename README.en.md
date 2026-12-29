@@ -3,7 +3,7 @@
 
 <div align="center">
   <a href="https://penpen.kdns.fr/">
-    <img src="./assets/logo.webp" alt="penpen Logo" width="108" />
+    <img src="./assets/logo.webp?v=20261229" alt="penpen Logo" width="108" />
   </a>
 
   <h1>penpen (AI)</h1>
